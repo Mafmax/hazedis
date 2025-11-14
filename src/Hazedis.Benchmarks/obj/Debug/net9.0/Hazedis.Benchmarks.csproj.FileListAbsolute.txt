@@ -59,3 +59,4 @@
 /mnt/c/workspace/hazedis/src/Hazedis.Benchmarks/bin/Debug/net9.0/System.Management.dll
 /mnt/c/workspace/hazedis/src/Hazedis.Benchmarks/bin/Debug/net9.0/runtimes/linux-x64/native/libcapstone.so
 /mnt/c/workspace/hazedis/src/Hazedis.Benchmarks/bin/Debug/net9.0/runtimes/win/lib/net9.0/System.Management.dll
+/mnt/c/workspace/hazedis/src/Hazedis.Benchmarks/obj/Debug/net9.0/Hazedis.Benchmarks.sourcelink.json

@@ -2,7 +2,7 @@
 <html lang='en'>
 <head>
 <meta charset='utf-8' />
-<title>CacheBenchmarks-20251114-184729</title>
+<title>CacheBenchmarks-20251114-190900</title>
 
 <style type="text/css">
 	table { border-collapse: collapse; display: block; width: 100%; overflow: auto; }
@@ -24,10 +24,24 @@ LaunchCount=1  WarmupCount=5
 </code></pre>
 
 <table>
-<thead><tr><th>Method       </th><th>Mean</th><th>Error</th><th>StdDev</th><th>Min</th><th>Max</th><th>Rank</th><th>Gen0</th><th>Gen1</th><th>Gen2</th><th>Allocated</th>
+<thead><tr><th>Method   </th><th>PayloadFile   </th><th>Mean </th><th>Error</th><th>StdDev</th><th>Min  </th><th>Max  </th><th>Rank</th><th>Gen0</th><th>Gen1</th><th>Gen2</th><th>Allocated</th>
 </tr>
-</thead><tbody><tr><td>&#39;Redis SET+GET&#39;</td><td>716.0 &mu;s</td><td>17.55 &mu;s</td><td>16.42 &mu;s</td><td>688.9 &mu;s</td><td>736.7 &mu;s</td><td>1</td><td>4.8828</td><td>-</td><td>-</td><td>83.23 KB</td>
-</tr><tr><td>&#39;Hazelcast PUT+GET&#39;</td><td>756.2 &mu;s</td><td>32.89 &mu;s</td><td>29.16 &mu;s</td><td>716.3 &mu;s</td><td>797.1 &mu;s</td><td>1</td><td>79.1016</td><td>79.1016</td><td>79.1016</td><td>433.24 KB</td>
+</thead><tbody><tr><td>&#39;Hazelcast GET&#39;</td><td>/mnt/(...).json [52]</td><td>NA</td><td>NA</td><td>NA</td><td>NA</td><td>NA</td><td>?</td><td>NA</td><td>NA</td><td>NA</td><td>NA</td>
+</tr><tr><td>&#39;Redis GET&#39;</td><td>/mnt/(...).json [52]</td><td>246.1 &mu;s</td><td>9.39 &mu;s</td><td>8.79 &mu;s</td><td>234.2 &mu;s</td><td>264.1 &mu;s</td><td>1</td><td>0.9766</td><td>-</td><td>-</td><td>23104 B</td>
+</tr><tr><td>&#39;Redis GET&#39;</td><td>/mnt/(...).json [34]</td><td>318.5 &mu;s</td><td>13.27 &mu;s</td><td>12.41 &mu;s</td><td>298.1 &mu;s</td><td>335.4 &mu;s</td><td>2</td><td>4.8828</td><td>0.4883</td><td>-</td><td>84544 B</td>
+</tr><tr><td>&#39;Redis SET&#39;</td><td>/mnt/(...).json [52]</td><td>329.1 &mu;s</td><td>24.87 &mu;s</td><td>22.04 &mu;s</td><td>283.9 &mu;s</td><td>365.8 &mu;s</td><td>2</td><td>-</td><td>-</td><td>-</td><td>329 B</td>
+</tr><tr><td>&#39;Hazelcast PUT&#39;</td><td>/mnt/(...).json [34]</td><td>385.0 &mu;s</td><td>14.97 &mu;s</td><td>12.50 &mu;s</td><td>361.6 &mu;s</td><td>406.9 &mu;s</td><td>3</td><td>27.3438</td><td>27.3438</td><td>27.3438</td><td>183199 B</td>
+</tr><tr><td>&#39;Hazelcast PUT&#39;</td><td>/mnt/(...).json [53]</td><td>431.3 &mu;s</td><td>50.27 &mu;s</td><td>44.56 &mu;s</td><td>369.8 &mu;s</td><td>510.5 &mu;s</td><td>3</td><td>82.0313</td><td>82.0313</td><td>82.0313</td><td>290600 B</td>
+</tr><tr><td>&#39;Hazelcast GET&#39;</td><td>/mnt/(...).json [53]</td><td>438.3 &mu;s</td><td>210.22 &mu;s</td><td>186.36 &mu;s</td><td>229.4 &mu;s</td><td>629.0 &mu;s</td><td>3</td><td>-</td><td>-</td><td>-</td><td>6800 B</td>
+</tr><tr><td>&#39;Hazelcast GET&#39;</td><td>/mnt/(...).json [34]</td><td>438.5 &mu;s</td><td>22.13 &mu;s</td><td>20.70 &mu;s</td><td>401.4 &mu;s</td><td>482.6 &mu;s</td><td>3</td><td>51.7578</td><td>51.7578</td><td>51.7578</td><td>260409 B</td>
+</tr><tr><td>&#39;Redis SET&#39;</td><td>/mnt/(...).json [34]</td><td>445.7 &mu;s</td><td>19.08 &mu;s</td><td>16.92 &mu;s</td><td>420.8 &mu;s</td><td>478.1 &mu;s</td><td>3</td><td>-</td><td>-</td><td>-</td><td>640 B</td>
+</tr><tr><td>&#39;Redis GET&#39;</td><td>/mnt/(...).json [53]</td><td>460.2 &mu;s</td><td>25.27 &mu;s</td><td>23.64 &mu;s</td><td>429.6 &mu;s</td><td>509.4 &mu;s</td><td>3</td><td>43.4570</td><td>43.4570</td><td>43.4570</td><td>137949 B</td>
+</tr><tr><td>&#39;Redis SET&#39;</td><td>/mnt/(...).json [53]</td><td>539.4 &mu;s</td><td>25.94 &mu;s</td><td>23.00 &mu;s</td><td>514.8 &mu;s</td><td>586.3 &mu;s</td><td>4</td><td>-</td><td>-</td><td>-</td><td>784 B</td>
+</tr><tr><td>&#39;Redis GET&#39;</td><td>/mnt/(...).json [52]</td><td>734.0 &mu;s</td><td>63.00 &mu;s</td><td>58.93 &mu;s</td><td>639.6 &mu;s</td><td>825.2 &mu;s</td><td>5</td><td>141.6016</td><td>141.6016</td><td>141.6016</td><td>577837 B</td>
+</tr><tr><td>&#39;Hazelcast PUT&#39;</td><td>/mnt/(...).json [52]</td><td>908.7 &mu;s</td><td>195.46 &mu;s</td><td>173.27 &mu;s</td><td>713.7 &mu;s</td><td>1,316.3 &mu;s</td><td>5</td><td>248.0469</td><td>247.0703</td><td>247.0703</td><td>1170463 B</td>
+</tr><tr><td>&#39;Hazelcast GET&#39;</td><td>/mnt/(...).json [52]</td><td>1,131.5 &mu;s</td><td>325.16 &mu;s</td><td>271.53 &mu;s</td><td>240.9 &mu;s</td><td>1,278.3 &mu;s</td><td>6</td><td>-</td><td>-</td><td>-</td><td>6800 B</td>
+</tr><tr><td>&#39;Redis SET&#39;</td><td>/mnt/(...).json [52]</td><td>1,340.7 &mu;s</td><td>128.57 &mu;s</td><td>113.98 &mu;s</td><td>1,201.1 &mu;s</td><td>1,592.0 &mu;s</td><td>6</td><td>-</td><td>-</td><td>-</td><td>2528 B</td>
+</tr><tr><td>&#39;Hazelcast PUT&#39;</td><td>/mnt/(...).json [52]</td><td>51,973.5 &mu;s</td><td>1,621.55 &mu;s</td><td>1,437.46 &mu;s</td><td>49,746.1 &mu;s</td><td>54,792.9 &mu;s</td><td>7</td><td>-</td><td>-</td><td>-</td><td>60248 B</td>
 </tr></tbody></table>
 </body>
 </html>

@@ -1,0 +1,1969 @@
+// Validating benchmarks:
+// ***** BenchmarkRunner: Start   *****
+// ***** Found 16 benchmark(s) in total *****
+// ***** Building 1 exe(s) in Parallel: Start   *****
+Unable to find .sln or .csproj file. Will use current directory /mnt/c/workspace/hazedis to search for project file. If you don't use .sln file on purpose it should not be a problem.
+// start dotnet  restore --nodeReuse:false /p:UseSharedCompilation=false /p:Deterministic=true /p:Optimize=true /p:ArtifactsPath="/mnt/c/workspace/hazedis/src/Hazedis.Benchmarks/bin/Release/net9.0/Hazedis.Benchmarks-RedisHazelcast-1/" /p:OutDir="/mnt/c/workspace/hazedis/src/Hazedis.Benchmarks/bin/Release/net9.0/Hazedis.Benchmarks-RedisHazelcast-1/bin/Release/net9.0/" /p:OutputPath="/mnt/c/workspace/hazedis/src/Hazedis.Benchmarks/bin/Release/net9.0/Hazedis.Benchmarks-RedisHazelcast-1/bin/Release/net9.0/" /p:PublishDir="/mnt/c/workspace/hazedis/src/Hazedis.Benchmarks/bin/Release/net9.0/Hazedis.Benchmarks-RedisHazelcast-1/publish/" in /mnt/c/workspace/hazedis/src/Hazedis.Benchmarks/bin/Release/net9.0/Hazedis.Benchmarks-RedisHazelcast-1
+// command took 1.02 sec and exited with 0
+// start dotnet  build -c Release --no-restore --nodeReuse:false /p:UseSharedCompilation=false /p:Deterministic=true /p:Optimize=true /p:ArtifactsPath="/mnt/c/workspace/hazedis/src/Hazedis.Benchmarks/bin/Release/net9.0/Hazedis.Benchmarks-RedisHazelcast-1/" /p:OutDir="/mnt/c/workspace/hazedis/src/Hazedis.Benchmarks/bin/Release/net9.0/Hazedis.Benchmarks-RedisHazelcast-1/bin/Release/net9.0/" /p:OutputPath="/mnt/c/workspace/hazedis/src/Hazedis.Benchmarks/bin/Release/net9.0/Hazedis.Benchmarks-RedisHazelcast-1/bin/Release/net9.0/" /p:PublishDir="/mnt/c/workspace/hazedis/src/Hazedis.Benchmarks/bin/Release/net9.0/Hazedis.Benchmarks-RedisHazelcast-1/publish/" --output "/mnt/c/workspace/hazedis/src/Hazedis.Benchmarks/bin/Release/net9.0/Hazedis.Benchmarks-RedisHazelcast-1/bin/Release/net9.0/" in /mnt/c/workspace/hazedis/src/Hazedis.Benchmarks/bin/Release/net9.0/Hazedis.Benchmarks-RedisHazelcast-1
+// command took 3.55 sec and exited with 0
+// ***** Done, took 00:00:05 (5.02 sec)   *****
+// Found 16 benchmarks:
+//   CacheBenchmarks.'Redis SET': RedisHazelcast(Runtime=.NET 9.0, IterationCount=15, LaunchCount=1, WarmupCount=5) [PayloadFile=/mnt/(...).json [34]]
+//   CacheBenchmarks.'Redis GET': RedisHazelcast(Runtime=.NET 9.0, IterationCount=15, LaunchCount=1, WarmupCount=5) [PayloadFile=/mnt/(...).json [34]]
+//   CacheBenchmarks.'Hazelcast PUT': RedisHazelcast(Runtime=.NET 9.0, IterationCount=15, LaunchCount=1, WarmupCount=5) [PayloadFile=/mnt/(...).json [34]]
+//   CacheBenchmarks.'Hazelcast GET': RedisHazelcast(Runtime=.NET 9.0, IterationCount=15, LaunchCount=1, WarmupCount=5) [PayloadFile=/mnt/(...).json [34]]
+//   CacheBenchmarks.'Redis SET': RedisHazelcast(Runtime=.NET 9.0, IterationCount=15, LaunchCount=1, WarmupCount=5) [PayloadFile=/mnt/(...).json [52]]
+//   CacheBenchmarks.'Redis GET': RedisHazelcast(Runtime=.NET 9.0, IterationCount=15, LaunchCount=1, WarmupCount=5) [PayloadFile=/mnt/(...).json [52]]
+//   CacheBenchmarks.'Hazelcast PUT': RedisHazelcast(Runtime=.NET 9.0, IterationCount=15, LaunchCount=1, WarmupCount=5) [PayloadFile=/mnt/(...).json [52]]
+//   CacheBenchmarks.'Hazelcast GET': RedisHazelcast(Runtime=.NET 9.0, IterationCount=15, LaunchCount=1, WarmupCount=5) [PayloadFile=/mnt/(...).json [52]]
+//   CacheBenchmarks.'Redis SET': RedisHazelcast(Runtime=.NET 9.0, IterationCount=15, LaunchCount=1, WarmupCount=5) [PayloadFile=/mnt/(...).json [53]]
+//   CacheBenchmarks.'Redis GET': RedisHazelcast(Runtime=.NET 9.0, IterationCount=15, LaunchCount=1, WarmupCount=5) [PayloadFile=/mnt/(...).json [53]]
+//   CacheBenchmarks.'Hazelcast PUT': RedisHazelcast(Runtime=.NET 9.0, IterationCount=15, LaunchCount=1, WarmupCount=5) [PayloadFile=/mnt/(...).json [53]]
+//   CacheBenchmarks.'Hazelcast GET': RedisHazelcast(Runtime=.NET 9.0, IterationCount=15, LaunchCount=1, WarmupCount=5) [PayloadFile=/mnt/(...).json [53]]
+//   CacheBenchmarks.'Redis SET': RedisHazelcast(Runtime=.NET 9.0, IterationCount=15, LaunchCount=1, WarmupCount=5) [PayloadFile=/mnt/(...).json [52]]
+//   CacheBenchmarks.'Redis GET': RedisHazelcast(Runtime=.NET 9.0, IterationCount=15, LaunchCount=1, WarmupCount=5) [PayloadFile=/mnt/(...).json [52]]
+//   CacheBenchmarks.'Hazelcast PUT': RedisHazelcast(Runtime=.NET 9.0, IterationCount=15, LaunchCount=1, WarmupCount=5) [PayloadFile=/mnt/(...).json [52]]
+//   CacheBenchmarks.'Hazelcast GET': RedisHazelcast(Runtime=.NET 9.0, IterationCount=15, LaunchCount=1, WarmupCount=5) [PayloadFile=/mnt/(...).json [52]]
+
+// **************************
+// Benchmark: CacheBenchmarks.'Redis SET': RedisHazelcast(Runtime=.NET 9.0, IterationCount=15, LaunchCount=1, WarmupCount=5) [PayloadFile=/mnt/(...).json [34]]
+// *** Execute ***
+// Launch: 1 / 1
+// Execute: dotnet Hazedis.Benchmarks-RedisHazelcast-1.dll --anonymousPipes 136 137 --benchmarkName "CacheBenchmarks.RedisWriteAsync(PayloadFile: \"/mnt/c/workspace/hazedis/load.json\")" --job RedisHazelcast --benchmarkId 0 in /mnt/c/workspace/hazedis/src/Hazedis.Benchmarks/bin/Release/net9.0/Hazedis.Benchmarks-RedisHazelcast-1/bin/Release/net9.0
+// Failed to set up high priority (Permission denied). In order to run benchmarks with high priority, make sure you have the right permissions.
+// BeforeAnythingElse
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.15.6
+// Runtime=.NET 9.0.10 (9.0.10, 9.0.1025.47515), X64 RyuJIT x86-64-v3
+// GC=Concurrent Workstation
+// HardwareIntrinsics=AVX2+BMI1+BMI2+F16C+FMA+LZCNT+MOVBE,AVX,SSE3+SSSE3+SSE4.1+SSE4.2+POPCNT,X86Base+SSE+SSE2,AES+PCLMUL VectorSize=256
+// Job: RedisHazelcast(IterationCount=15, LaunchCount=1, WarmupCount=5)
+
+OverheadJitting  1: 1 op, 143235.00 ns, 143.2350 us/op
+WorkloadJitting  1: 1 op, 1590586.00 ns, 1.5906 ms/op
+
+OverheadJitting  2: 16 op, 202381.00 ns, 12.6488 us/op
+WorkloadJitting  2: 16 op, 8315204.00 ns, 519.7003 us/op
+
+WorkloadPilot    1: 16 op, 7804906.00 ns, 487.8066 us/op
+WorkloadPilot    2: 32 op, 15149271.00 ns, 473.4147 us/op
+WorkloadPilot    3: 64 op, 29624845.00 ns, 462.8882 us/op
+WorkloadPilot    4: 128 op, 54523155.00 ns, 425.9621 us/op
+WorkloadPilot    5: 256 op, 112448087.00 ns, 439.2503 us/op
+WorkloadPilot    6: 512 op, 266287350.00 ns, 520.0925 us/op
+WorkloadPilot    7: 1024 op, 439391607.00 ns, 429.0934 us/op
+WorkloadPilot    8: 2048 op, 903887903.00 ns, 441.3515 us/op
+
+OverheadWarmup   1: 2048 op, 5593.00 ns, 2.7310 ns/op
+OverheadWarmup   2: 2048 op, 3628.00 ns, 1.7715 ns/op
+OverheadWarmup   3: 2048 op, 3379.00 ns, 1.6499 ns/op
+OverheadWarmup   4: 2048 op, 3369.00 ns, 1.6450 ns/op
+OverheadWarmup   5: 2048 op, 3429.00 ns, 1.6743 ns/op
+OverheadWarmup   6: 2048 op, 3319.00 ns, 1.6206 ns/op
+OverheadWarmup   7: 2048 op, 3359.00 ns, 1.6401 ns/op
+OverheadWarmup   8: 2048 op, 3619.00 ns, 1.7671 ns/op
+OverheadWarmup   9: 2048 op, 3678.00 ns, 1.7959 ns/op
+OverheadWarmup  10: 2048 op, 3350.00 ns, 1.6357 ns/op
+
+OverheadActual   1: 2048 op, 3539.00 ns, 1.7280 ns/op
+OverheadActual   2: 2048 op, 3619.00 ns, 1.7671 ns/op
+OverheadActual   3: 2048 op, 3509.00 ns, 1.7134 ns/op
+OverheadActual   4: 2048 op, 3469.00 ns, 1.6938 ns/op
+OverheadActual   5: 2048 op, 4216.00 ns, 2.0586 ns/op
+OverheadActual   6: 2048 op, 3709.00 ns, 1.8110 ns/op
+OverheadActual   7: 2048 op, 3440.00 ns, 1.6797 ns/op
+OverheadActual   8: 2048 op, 3718.00 ns, 1.8154 ns/op
+OverheadActual   9: 2048 op, 3589.00 ns, 1.7524 ns/op
+OverheadActual  10: 2048 op, 4316.00 ns, 2.1074 ns/op
+OverheadActual  11: 2048 op, 3489.00 ns, 1.7036 ns/op
+OverheadActual  12: 2048 op, 4207.00 ns, 2.0542 ns/op
+OverheadActual  13: 2048 op, 3649.00 ns, 1.7817 ns/op
+OverheadActual  14: 2048 op, 3479.00 ns, 1.6987 ns/op
+OverheadActual  15: 2048 op, 3380.00 ns, 1.6504 ns/op
+
+WorkloadWarmup   1: 2048 op, 864877037.00 ns, 422.3032 us/op
+WorkloadWarmup   2: 2048 op, 886810506.00 ns, 433.0129 us/op
+WorkloadWarmup   3: 2048 op, 934352070.00 ns, 456.2266 us/op
+WorkloadWarmup   4: 2048 op, 920247101.00 ns, 449.3394 us/op
+WorkloadWarmup   5: 2048 op, 849409701.00 ns, 414.7508 us/op
+
+// BeforeActualRun
+WorkloadActual   1: 2048 op, 861765720.00 ns, 420.7840 us/op
+WorkloadActual   2: 2048 op, 865091480.00 ns, 422.4079 us/op
+WorkloadActual   3: 2048 op, 923969663.00 ns, 451.1571 us/op
+WorkloadActual   4: 2048 op, 881721585.00 ns, 430.5281 us/op
+WorkloadActual   5: 2048 op, 1072975699.00 ns, 523.9139 us/op
+WorkloadActual   6: 2048 op, 962461167.00 ns, 469.9517 us/op
+WorkloadActual   7: 2048 op, 908187511.00 ns, 443.4509 us/op
+WorkloadActual   8: 2048 op, 915280188.00 ns, 446.9142 us/op
+WorkloadActual   9: 2048 op, 894550982.00 ns, 436.7925 us/op
+WorkloadActual  10: 2048 op, 898283769.00 ns, 438.6151 us/op
+WorkloadActual  11: 2048 op, 900511599.00 ns, 439.7029 us/op
+WorkloadActual  12: 2048 op, 909899838.00 ns, 444.2870 us/op
+WorkloadActual  13: 2048 op, 922110850.00 ns, 450.2494 us/op
+WorkloadActual  14: 2048 op, 956982480.00 ns, 467.2766 us/op
+WorkloadActual  15: 2048 op, 979109619.00 ns, 478.0809 us/op
+
+// AfterActualRun
+WorkloadResult   1: 2048 op, 861762131.00 ns, 420.7823 us/op
+WorkloadResult   2: 2048 op, 865087891.00 ns, 422.4062 us/op
+WorkloadResult   3: 2048 op, 923966074.00 ns, 451.1553 us/op
+WorkloadResult   4: 2048 op, 881717996.00 ns, 430.5264 us/op
+WorkloadResult   5: 2048 op, 962457578.00 ns, 469.9500 us/op
+WorkloadResult   6: 2048 op, 908183922.00 ns, 443.4492 us/op
+WorkloadResult   7: 2048 op, 915276599.00 ns, 446.9124 us/op
+WorkloadResult   8: 2048 op, 894547393.00 ns, 436.7907 us/op
+WorkloadResult   9: 2048 op, 898280180.00 ns, 438.6134 us/op
+WorkloadResult  10: 2048 op, 900508010.00 ns, 439.7012 us/op
+WorkloadResult  11: 2048 op, 909896249.00 ns, 444.2853 us/op
+WorkloadResult  12: 2048 op, 922107261.00 ns, 450.2477 us/op
+WorkloadResult  13: 2048 op, 956978891.00 ns, 467.2748 us/op
+WorkloadResult  14: 2048 op, 979106030.00 ns, 478.0791 us/op
+// GC:  0 0 0 1310720 2048
+// Threading:  2049 47 2048
+
+// AfterAll
+// Benchmark Process 96689 has exited with code 0.
+
+Mean = 445.727 μs, StdErr = 4.521 μs (1.01%), N = 14, StdDev = 16.917 μs
+Min = 420.782 μs, Q1 = 437.246 μs, Median = 443.867 μs, Q3 = 450.928 μs, Max = 478.079 μs
+IQR = 13.682 μs, LowerFence = 416.723 μs, UpperFence = 471.451 μs
+ConfidenceInterval = [426.644 μs; 464.810 μs] (CI 99.9%), Margin = 19.083 μs (4.28% of Mean)
+Skewness = 0.37, Kurtosis = 2.1, MValue = 2
+
+// ** Remained 15 (93.8 %) benchmark(s) to run. Estimated finish 2025-11-14 19:20 (0h 10m from now) **
+// **************************
+// Benchmark: CacheBenchmarks.'Redis GET': RedisHazelcast(Runtime=.NET 9.0, IterationCount=15, LaunchCount=1, WarmupCount=5) [PayloadFile=/mnt/(...).json [34]]
+// *** Execute ***
+// Launch: 1 / 1
+// Execute: dotnet Hazedis.Benchmarks-RedisHazelcast-1.dll --anonymousPipes 136 137 --benchmarkName "CacheBenchmarks.RedisReadAsync(PayloadFile: \"/mnt/c/workspace/hazedis/load.json\")" --job RedisHazelcast --benchmarkId 1 in /mnt/c/workspace/hazedis/src/Hazedis.Benchmarks/bin/Release/net9.0/Hazedis.Benchmarks-RedisHazelcast-1/bin/Release/net9.0
+// Failed to set up high priority (Permission denied). In order to run benchmarks with high priority, make sure you have the right permissions.
+// BeforeAnythingElse
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.15.6
+// Runtime=.NET 9.0.10 (9.0.10, 9.0.1025.47515), X64 RyuJIT x86-64-v3
+// GC=Concurrent Workstation
+// HardwareIntrinsics=AVX2+BMI1+BMI2+F16C+FMA+LZCNT+MOVBE,AVX,SSE3+SSSE3+SSE4.1+SSE4.2+POPCNT,X86Base+SSE+SSE2,AES+PCLMUL VectorSize=256
+// Job: RedisHazelcast(IterationCount=15, LaunchCount=1, WarmupCount=5)
+
+OverheadJitting  1: 1 op, 141655.00 ns, 141.6550 us/op
+WorkloadJitting  1: 1 op, 2673552.00 ns, 2.6736 ms/op
+
+OverheadJitting  2: 16 op, 164979.00 ns, 10.3112 us/op
+WorkloadJitting  2: 16 op, 8265249.00 ns, 516.5781 us/op
+
+WorkloadPilot    1: 16 op, 6080637.00 ns, 380.0398 us/op
+WorkloadPilot    2: 32 op, 10822803.00 ns, 338.2126 us/op
+WorkloadPilot    3: 64 op, 22534738.00 ns, 352.1053 us/op
+WorkloadPilot    4: 128 op, 44468286.00 ns, 347.4085 us/op
+WorkloadPilot    5: 256 op, 89760166.00 ns, 350.6256 us/op
+WorkloadPilot    6: 512 op, 156125767.00 ns, 304.9331 us/op
+WorkloadPilot    7: 1024 op, 320776740.00 ns, 313.2585 us/op
+WorkloadPilot    8: 2048 op, 601401122.00 ns, 293.6529 us/op
+
+OverheadWarmup   1: 2048 op, 5628.00 ns, 2.7480 ns/op
+OverheadWarmup   2: 2048 op, 4114.00 ns, 2.0088 ns/op
+OverheadWarmup   3: 2048 op, 3467.00 ns, 1.6929 ns/op
+OverheadWarmup   4: 2048 op, 3477.00 ns, 1.6978 ns/op
+OverheadWarmup   5: 2048 op, 3457.00 ns, 1.6880 ns/op
+OverheadWarmup   6: 2048 op, 3736.00 ns, 1.8242 ns/op
+OverheadWarmup   7: 2048 op, 3587.00 ns, 1.7515 ns/op
+
+OverheadActual   1: 2048 op, 3547.00 ns, 1.7319 ns/op
+OverheadActual   2: 2048 op, 3637.00 ns, 1.7759 ns/op
+OverheadActual   3: 2048 op, 3486.00 ns, 1.7021 ns/op
+OverheadActual   4: 2048 op, 3517.00 ns, 1.7173 ns/op
+OverheadActual   5: 2048 op, 3497.00 ns, 1.7075 ns/op
+OverheadActual   6: 2048 op, 3776.00 ns, 1.8438 ns/op
+OverheadActual   7: 2048 op, 3606.00 ns, 1.7607 ns/op
+OverheadActual   8: 2048 op, 3527.00 ns, 1.7222 ns/op
+OverheadActual   9: 2048 op, 3636.00 ns, 1.7754 ns/op
+OverheadActual  10: 2048 op, 5021.00 ns, 2.4517 ns/op
+OverheadActual  11: 2048 op, 3666.00 ns, 1.7900 ns/op
+OverheadActual  12: 2048 op, 3537.00 ns, 1.7271 ns/op
+OverheadActual  13: 2048 op, 3447.00 ns, 1.6831 ns/op
+OverheadActual  14: 2048 op, 3447.00 ns, 1.6831 ns/op
+OverheadActual  15: 2048 op, 3447.00 ns, 1.6831 ns/op
+
+WorkloadWarmup   1: 2048 op, 653817676.00 ns, 319.2469 us/op
+WorkloadWarmup   2: 2048 op, 608578414.00 ns, 297.1574 us/op
+WorkloadWarmup   3: 2048 op, 682801446.00 ns, 333.3991 us/op
+WorkloadWarmup   4: 2048 op, 692414565.00 ns, 338.0930 us/op
+WorkloadWarmup   5: 2048 op, 679387699.00 ns, 331.7323 us/op
+
+// BeforeActualRun
+WorkloadActual   1: 2048 op, 670585158.00 ns, 327.4342 us/op
+WorkloadActual   2: 2048 op, 662456689.00 ns, 323.4652 us/op
+WorkloadActual   3: 2048 op, 657001815.00 ns, 320.8017 us/op
+WorkloadActual   4: 2048 op, 677479266.00 ns, 330.8004 us/op
+WorkloadActual   5: 2048 op, 673101689.00 ns, 328.6629 us/op
+WorkloadActual   6: 2048 op, 674947215.00 ns, 329.5641 us/op
+WorkloadActual   7: 2048 op, 661435088.00 ns, 322.9664 us/op
+WorkloadActual   8: 2048 op, 610598005.00 ns, 298.1436 us/op
+WorkloadActual   9: 2048 op, 618633196.00 ns, 302.0670 us/op
+WorkloadActual  10: 2048 op, 622989251.00 ns, 304.1940 us/op
+WorkloadActual  11: 2048 op, 686975218.00 ns, 335.4371 us/op
+WorkloadActual  12: 2048 op, 617089956.00 ns, 301.3135 us/op
+WorkloadActual  13: 2048 op, 631392875.00 ns, 308.2973 us/op
+WorkloadActual  14: 2048 op, 650557014.00 ns, 317.6548 us/op
+WorkloadActual  15: 2048 op, 669795823.00 ns, 327.0487 us/op
+
+// AfterActualRun
+WorkloadResult   1: 2048 op, 670581621.00 ns, 327.4324 us/op
+WorkloadResult   2: 2048 op, 662453152.00 ns, 323.4635 us/op
+WorkloadResult   3: 2048 op, 656998278.00 ns, 320.7999 us/op
+WorkloadResult   4: 2048 op, 677475729.00 ns, 330.7987 us/op
+WorkloadResult   5: 2048 op, 673098152.00 ns, 328.6612 us/op
+WorkloadResult   6: 2048 op, 674943678.00 ns, 329.5623 us/op
+WorkloadResult   7: 2048 op, 661431551.00 ns, 322.9646 us/op
+WorkloadResult   8: 2048 op, 610594468.00 ns, 298.1418 us/op
+WorkloadResult   9: 2048 op, 618629659.00 ns, 302.0653 us/op
+WorkloadResult  10: 2048 op, 622985714.00 ns, 304.1922 us/op
+WorkloadResult  11: 2048 op, 686971681.00 ns, 335.4354 us/op
+WorkloadResult  12: 2048 op, 617086419.00 ns, 301.3117 us/op
+WorkloadResult  13: 2048 op, 631389338.00 ns, 308.2956 us/op
+WorkloadResult  14: 2048 op, 650553477.00 ns, 317.6531 us/op
+WorkloadResult  15: 2048 op, 669792286.00 ns, 327.0470 us/op
+// GC:  10 1 0 173146112 2048
+// Threading:  2475 263 2048
+
+// AfterAll
+// Benchmark Process 96846 has exited with code 0.
+
+Mean = 318.522 μs, StdErr = 3.204 μs (1.01%), N = 15, StdDev = 12.409 μs
+Min = 298.142 μs, Q1 = 306.244 μs, Median = 322.965 μs, Q3 = 328.047 μs, Max = 335.435 μs
+IQR = 21.803 μs, LowerFence = 273.540 μs, UpperFence = 360.751 μs
+ConfidenceInterval = [305.255 μs; 331.788 μs] (CI 99.9%), Margin = 13.266 μs (4.17% of Mean)
+Skewness = -0.4, Kurtosis = 1.49, MValue = 3.11
+
+// ** Remained 14 (87.5 %) benchmark(s) to run. Estimated finish 2025-11-14 19:18 (0h 8m from now) **
+// **************************
+// Benchmark: CacheBenchmarks.'Hazelcast PUT': RedisHazelcast(Runtime=.NET 9.0, IterationCount=15, LaunchCount=1, WarmupCount=5) [PayloadFile=/mnt/(...).json [34]]
+// *** Execute ***
+// Launch: 1 / 1
+// Execute: dotnet Hazedis.Benchmarks-RedisHazelcast-1.dll --anonymousPipes 136 137 --benchmarkName "CacheBenchmarks.HazelcastWriteAsync(PayloadFile: \"/mnt/c/workspace/hazedis/load.json\")" --job RedisHazelcast --benchmarkId 2 in /mnt/c/workspace/hazedis/src/Hazedis.Benchmarks/bin/Release/net9.0/Hazedis.Benchmarks-RedisHazelcast-1/bin/Release/net9.0
+// Failed to set up high priority (Permission denied). In order to run benchmarks with high priority, make sure you have the right permissions.
+// BeforeAnythingElse
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.15.6
+// Runtime=.NET 9.0.10 (9.0.10, 9.0.1025.47515), X64 RyuJIT x86-64-v3
+// GC=Concurrent Workstation
+// HardwareIntrinsics=AVX2+BMI1+BMI2+F16C+FMA+LZCNT+MOVBE,AVX,SSE3+SSSE3+SSE4.1+SSE4.2+POPCNT,X86Base+SSE+SSE2,AES+PCLMUL VectorSize=256
+// Job: RedisHazelcast(IterationCount=15, LaunchCount=1, WarmupCount=5)
+
+OverheadJitting  1: 1 op, 187110.00 ns, 187.1100 us/op
+WorkloadJitting  1: 1 op, 1377509.00 ns, 1.3775 ms/op
+
+OverheadJitting  2: 16 op, 248716.00 ns, 15.5448 us/op
+WorkloadJitting  2: 16 op, 10135620.00 ns, 633.4763 us/op
+
+WorkloadPilot    1: 16 op, 8378790.00 ns, 523.6744 us/op
+WorkloadPilot    2: 32 op, 15719345.00 ns, 491.2295 us/op
+WorkloadPilot    3: 64 op, 34876039.00 ns, 544.9381 us/op
+WorkloadPilot    4: 128 op, 62722330.00 ns, 490.0182 us/op
+WorkloadPilot    5: 256 op, 125732555.00 ns, 491.1428 us/op
+WorkloadPilot    6: 512 op, 233074274.00 ns, 455.2232 us/op
+WorkloadPilot    7: 1024 op, 442665278.00 ns, 432.2903 us/op
+WorkloadPilot    8: 2048 op, 866526345.00 ns, 423.1086 us/op
+
+OverheadWarmup   1: 2048 op, 7410.00 ns, 3.6182 ns/op
+OverheadWarmup   2: 2048 op, 3955.00 ns, 1.9312 ns/op
+OverheadWarmup   3: 2048 op, 3756.00 ns, 1.8340 ns/op
+OverheadWarmup   4: 2048 op, 5399.00 ns, 2.6362 ns/op
+OverheadWarmup   5: 2048 op, 3785.00 ns, 1.8481 ns/op
+OverheadWarmup   6: 2048 op, 3716.00 ns, 1.8145 ns/op
+OverheadWarmup   7: 2048 op, 3776.00 ns, 1.8438 ns/op
+OverheadWarmup   8: 2048 op, 3746.00 ns, 1.8291 ns/op
+
+OverheadActual   1: 2048 op, 3805.00 ns, 1.8579 ns/op
+OverheadActual   2: 2048 op, 3815.00 ns, 1.8628 ns/op
+OverheadActual   3: 2048 op, 3835.00 ns, 1.8726 ns/op
+OverheadActual   4: 2048 op, 5130.00 ns, 2.5049 ns/op
+OverheadActual   5: 2048 op, 3954.00 ns, 1.9307 ns/op
+OverheadActual   6: 2048 op, 3845.00 ns, 1.8774 ns/op
+OverheadActual   7: 2048 op, 3616.00 ns, 1.7656 ns/op
+OverheadActual   8: 2048 op, 3646.00 ns, 1.7803 ns/op
+OverheadActual   9: 2048 op, 3606.00 ns, 1.7607 ns/op
+OverheadActual  10: 2048 op, 3566.00 ns, 1.7412 ns/op
+OverheadActual  11: 2048 op, 3497.00 ns, 1.7075 ns/op
+OverheadActual  12: 2048 op, 3486.00 ns, 1.7021 ns/op
+OverheadActual  13: 2048 op, 3516.00 ns, 1.7168 ns/op
+OverheadActual  14: 2048 op, 3755.00 ns, 1.8335 ns/op
+OverheadActual  15: 2048 op, 3705.00 ns, 1.8091 ns/op
+
+WorkloadWarmup   1: 2048 op, 762054256.00 ns, 372.0968 us/op
+WorkloadWarmup   2: 2048 op, 778190738.00 ns, 379.9759 us/op
+WorkloadWarmup   3: 2048 op, 751092776.00 ns, 366.7445 us/op
+WorkloadWarmup   4: 2048 op, 752125760.00 ns, 367.2489 us/op
+WorkloadWarmup   5: 2048 op, 760901678.00 ns, 371.5340 us/op
+
+// BeforeActualRun
+WorkloadActual   1: 2048 op, 740498690.00 ns, 361.5716 us/op
+WorkloadActual   2: 2048 op, 774977899.00 ns, 378.4072 us/op
+WorkloadActual   3: 2048 op, 777353708.00 ns, 379.5672 us/op
+WorkloadActual   4: 2048 op, 779274884.00 ns, 380.5053 us/op
+WorkloadActual   5: 2048 op, 915536916.00 ns, 447.0395 us/op
+WorkloadActual   6: 2048 op, 745674433.00 ns, 364.0988 us/op
+WorkloadActual   7: 2048 op, 794327472.00 ns, 387.8552 us/op
+WorkloadActual   8: 2048 op, 833394572.00 ns, 406.9309 us/op
+WorkloadActual   9: 2048 op, 797727563.00 ns, 389.5154 us/op
+WorkloadActual  10: 2048 op, 797300457.00 ns, 389.3069 us/op
+WorkloadActual  11: 2048 op, 4531451201.00 ns, 2.2126 ms/op
+WorkloadActual  12: 2048 op, 792279088.00 ns, 386.8550 us/op
+WorkloadActual  13: 2048 op, 796152069.00 ns, 388.7461 us/op
+WorkloadActual  14: 2048 op, 808916698.00 ns, 394.9789 us/op
+WorkloadActual  15: 2048 op, 813656018.00 ns, 397.2930 us/op
+
+// AfterActualRun
+WorkloadResult   1: 2048 op, 740494985.00 ns, 361.5698 us/op
+WorkloadResult   2: 2048 op, 774974194.00 ns, 378.4054 us/op
+WorkloadResult   3: 2048 op, 777350003.00 ns, 379.5654 us/op
+WorkloadResult   4: 2048 op, 779271179.00 ns, 380.5035 us/op
+WorkloadResult   5: 2048 op, 745670728.00 ns, 364.0970 us/op
+WorkloadResult   6: 2048 op, 794323767.00 ns, 387.8534 us/op
+WorkloadResult   7: 2048 op, 833390867.00 ns, 406.9291 us/op
+WorkloadResult   8: 2048 op, 797723858.00 ns, 389.5136 us/op
+WorkloadResult   9: 2048 op, 797296752.00 ns, 389.3051 us/op
+WorkloadResult  10: 2048 op, 792275383.00 ns, 386.8532 us/op
+WorkloadResult  11: 2048 op, 796148364.00 ns, 388.7443 us/op
+WorkloadResult  12: 2048 op, 808912993.00 ns, 394.9770 us/op
+WorkloadResult  13: 2048 op, 813652313.00 ns, 397.2912 us/op
+// GC:  56 56 56 375191552 2048
+// Threading:  8193 1 2048
+
+// AfterAll
+// Benchmark Process 96986 has exited with code 0.
+
+Mean = 385.047 μs, StdErr = 3.467 μs (0.90%), N = 13, StdDev = 12.500 μs
+Min = 361.570 μs, Q1 = 379.565 μs, Median = 387.853 μs, Q3 = 389.514 μs, Max = 406.929 μs
+IQR = 9.948 μs, LowerFence = 364.643 μs, UpperFence = 404.436 μs
+ConfidenceInterval = [370.077 μs; 400.017 μs] (CI 99.9%), Margin = 14.970 μs (3.89% of Mean)
+Skewness = -0.36, Kurtosis = 2.4, MValue = 2
+
+// ** Remained 13 (81.2 %) benchmark(s) to run. Estimated finish 2025-11-14 19:18 (0h 7m from now) **
+// **************************
+// Benchmark: CacheBenchmarks.'Hazelcast GET': RedisHazelcast(Runtime=.NET 9.0, IterationCount=15, LaunchCount=1, WarmupCount=5) [PayloadFile=/mnt/(...).json [34]]
+// *** Execute ***
+// Launch: 1 / 1
+// Execute: dotnet Hazedis.Benchmarks-RedisHazelcast-1.dll --anonymousPipes 136 137 --benchmarkName "CacheBenchmarks.HazelcastReadAsync(PayloadFile: \"/mnt/c/workspace/hazedis/load.json\")" --job RedisHazelcast --benchmarkId 3 in /mnt/c/workspace/hazedis/src/Hazedis.Benchmarks/bin/Release/net9.0/Hazedis.Benchmarks-RedisHazelcast-1/bin/Release/net9.0
+// Failed to set up high priority (Permission denied). In order to run benchmarks with high priority, make sure you have the right permissions.
+// BeforeAnythingElse
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.15.6
+// Runtime=.NET 9.0.10 (9.0.10, 9.0.1025.47515), X64 RyuJIT x86-64-v3
+// GC=Concurrent Workstation
+// HardwareIntrinsics=AVX2+BMI1+BMI2+F16C+FMA+LZCNT+MOVBE,AVX,SSE3+SSSE3+SSE4.1+SSE4.2+POPCNT,X86Base+SSE+SSE2,AES+PCLMUL VectorSize=256
+// Job: RedisHazelcast(IterationCount=15, LaunchCount=1, WarmupCount=5)
+
+OverheadJitting  1: 1 op, 157340.00 ns, 157.3400 us/op
+WorkloadJitting  1: 1 op, 7295191.00 ns, 7.2952 ms/op
+
+OverheadJitting  2: 16 op, 199668.00 ns, 12.4793 us/op
+WorkloadJitting  2: 16 op, 9991215.00 ns, 624.4509 us/op
+
+WorkloadPilot    1: 16 op, 8587642.00 ns, 536.7276 us/op
+WorkloadPilot    2: 32 op, 15840890.00 ns, 495.0278 us/op
+WorkloadPilot    3: 64 op, 32879900.00 ns, 513.7484 us/op
+WorkloadPilot    4: 128 op, 64960820.00 ns, 507.5064 us/op
+WorkloadPilot    5: 256 op, 127239360.00 ns, 497.0288 us/op
+WorkloadPilot    6: 512 op, 244271537.00 ns, 477.0928 us/op
+WorkloadPilot    7: 1024 op, 517084736.00 ns, 504.9656 us/op
+
+OverheadWarmup   1: 1024 op, 4162.00 ns, 4.0645 ns/op
+OverheadWarmup   2: 1024 op, 1952.00 ns, 1.9063 ns/op
+OverheadWarmup   3: 1024 op, 2669.00 ns, 2.6064 ns/op
+OverheadWarmup   4: 1024 op, 2440.00 ns, 2.3828 ns/op
+OverheadWarmup   5: 1024 op, 2082.00 ns, 2.0332 ns/op
+OverheadWarmup   6: 1024 op, 1812.00 ns, 1.7695 ns/op
+OverheadWarmup   7: 1024 op, 1902.00 ns, 1.8574 ns/op
+OverheadWarmup   8: 1024 op, 1932.00 ns, 1.8867 ns/op
+OverheadWarmup   9: 1024 op, 1842.00 ns, 1.7988 ns/op
+
+OverheadActual   1: 1024 op, 2012.00 ns, 1.9648 ns/op
+OverheadActual   2: 1024 op, 2500.00 ns, 2.4414 ns/op
+OverheadActual   3: 1024 op, 2460.00 ns, 2.4023 ns/op
+OverheadActual   4: 1024 op, 2420.00 ns, 2.3633 ns/op
+OverheadActual   5: 1024 op, 1853.00 ns, 1.8096 ns/op
+OverheadActual   6: 1024 op, 2340.00 ns, 2.2852 ns/op
+OverheadActual   7: 1024 op, 1972.00 ns, 1.9258 ns/op
+OverheadActual   8: 1024 op, 2261.00 ns, 2.2080 ns/op
+OverheadActual   9: 1024 op, 2211.00 ns, 2.1592 ns/op
+OverheadActual  10: 1024 op, 2221.00 ns, 2.1689 ns/op
+OverheadActual  11: 1024 op, 2052.00 ns, 2.0039 ns/op
+OverheadActual  12: 1024 op, 3227.00 ns, 3.1514 ns/op
+OverheadActual  13: 1024 op, 2012.00 ns, 1.9648 ns/op
+OverheadActual  14: 1024 op, 2539.00 ns, 2.4795 ns/op
+OverheadActual  15: 1024 op, 2330.00 ns, 2.2754 ns/op
+OverheadActual  16: 1024 op, 2001.00 ns, 1.9541 ns/op
+OverheadActual  17: 1024 op, 1892.00 ns, 1.8477 ns/op
+OverheadActual  18: 1024 op, 1942.00 ns, 1.8965 ns/op
+OverheadActual  19: 1024 op, 2032.00 ns, 1.9844 ns/op
+OverheadActual  20: 1024 op, 2121.00 ns, 2.0713 ns/op
+
+WorkloadWarmup   1: 1024 op, 457086468.00 ns, 446.3735 us/op
+WorkloadWarmup   2: 1024 op, 428519572.00 ns, 418.4761 us/op
+WorkloadWarmup   3: 1024 op, 429516267.00 ns, 419.4495 us/op
+WorkloadWarmup   4: 1024 op, 445705514.00 ns, 435.2593 us/op
+WorkloadWarmup   5: 1024 op, 443301191.00 ns, 432.9113 us/op
+
+// BeforeActualRun
+WorkloadActual   1: 1024 op, 462260477.00 ns, 451.4262 us/op
+WorkloadActual   2: 1024 op, 435955366.00 ns, 425.7377 us/op
+WorkloadActual   3: 1024 op, 433067332.00 ns, 422.9173 us/op
+WorkloadActual   4: 1024 op, 438176326.00 ns, 427.9066 us/op
+WorkloadActual   5: 1024 op, 441245783.00 ns, 430.9041 us/op
+WorkloadActual   6: 1024 op, 494151157.00 ns, 482.5695 us/op
+WorkloadActual   7: 1024 op, 411025169.00 ns, 401.3918 us/op
+WorkloadActual   8: 1024 op, 455924582.00 ns, 445.2388 us/op
+WorkloadActual   9: 1024 op, 443853727.00 ns, 433.4509 us/op
+WorkloadActual  10: 1024 op, 484858897.00 ns, 473.4950 us/op
+WorkloadActual  11: 1024 op, 459797887.00 ns, 449.0214 us/op
+WorkloadActual  12: 1024 op, 461198648.00 ns, 450.3893 us/op
+WorkloadActual  13: 1024 op, 433694272.00 ns, 423.5296 us/op
+WorkloadActual  14: 1024 op, 441838303.00 ns, 431.4827 us/op
+WorkloadActual  15: 1024 op, 438102026.00 ns, 427.8340 us/op
+
+// AfterActualRun
+WorkloadResult   1: 1024 op, 462258311.00 ns, 451.4241 us/op
+WorkloadResult   2: 1024 op, 435953200.00 ns, 425.7355 us/op
+WorkloadResult   3: 1024 op, 433065166.00 ns, 422.9152 us/op
+WorkloadResult   4: 1024 op, 438174160.00 ns, 427.9045 us/op
+WorkloadResult   5: 1024 op, 441243617.00 ns, 430.9020 us/op
+WorkloadResult   6: 1024 op, 494148991.00 ns, 482.5674 us/op
+WorkloadResult   7: 1024 op, 411023003.00 ns, 401.3897 us/op
+WorkloadResult   8: 1024 op, 455922416.00 ns, 445.2367 us/op
+WorkloadResult   9: 1024 op, 443851561.00 ns, 433.4488 us/op
+WorkloadResult  10: 1024 op, 484856731.00 ns, 473.4929 us/op
+WorkloadResult  11: 1024 op, 459795721.00 ns, 449.0193 us/op
+WorkloadResult  12: 1024 op, 461196482.00 ns, 450.3872 us/op
+WorkloadResult  13: 1024 op, 433692106.00 ns, 423.5274 us/op
+WorkloadResult  14: 1024 op, 441836137.00 ns, 431.4806 us/op
+WorkloadResult  15: 1024 op, 438099860.00 ns, 427.8319 us/op
+// GC:  53 53 53 266658848 1024
+// Threading:  8731 6 1024
+
+// AfterAll
+// Benchmark Process 97124 has exited with code 0.
+
+Mean = 438.484 μs, StdErr = 5.344 μs (1.22%), N = 15, StdDev = 20.696 μs
+Min = 401.390 μs, Q1 = 426.784 μs, Median = 431.481 μs, Q3 = 449.703 μs, Max = 482.567 μs
+IQR = 22.920 μs, LowerFence = 392.404 μs, UpperFence = 484.082 μs
+ConfidenceInterval = [416.359 μs; 460.610 μs] (CI 99.9%), Margin = 22.125 μs (5.05% of Mean)
+Skewness = 0.53, Kurtosis = 2.69, MValue = 2
+
+// ** Remained 12 (75.0 %) benchmark(s) to run. Estimated finish 2025-11-14 19:17 (0h 6m from now) **
+// **************************
+// Benchmark: CacheBenchmarks.'Redis SET': RedisHazelcast(Runtime=.NET 9.0, IterationCount=15, LaunchCount=1, WarmupCount=5) [PayloadFile=/mnt/(...).json [52]]
+// *** Execute ***
+// Launch: 1 / 1
+// Execute: dotnet Hazedis.Benchmarks-RedisHazelcast-1.dll --anonymousPipes 136 137 --benchmarkName "CacheBenchmarks.RedisWriteAsync(PayloadFile: \"/mnt/c/workspace/hazedis/payloads/payload-large.json\")" --job RedisHazelcast --benchmarkId 4 in /mnt/c/workspace/hazedis/src/Hazedis.Benchmarks/bin/Release/net9.0/Hazedis.Benchmarks-RedisHazelcast-1/bin/Release/net9.0
+// Failed to set up high priority (Permission denied). In order to run benchmarks with high priority, make sure you have the right permissions.
+// BeforeAnythingElse
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.15.6
+// Runtime=.NET 9.0.10 (9.0.10, 9.0.1025.47515), X64 RyuJIT x86-64-v3
+// GC=Concurrent Workstation
+// HardwareIntrinsics=AVX2+BMI1+BMI2+F16C+FMA+LZCNT+MOVBE,AVX,SSE3+SSSE3+SSE4.1+SSE4.2+POPCNT,X86Base+SSE+SSE2,AES+PCLMUL VectorSize=256
+// Job: RedisHazelcast(IterationCount=15, LaunchCount=1, WarmupCount=5)
+
+OverheadJitting  1: 1 op, 159722.00 ns, 159.7220 us/op
+WorkloadJitting  1: 1 op, 3206457.00 ns, 3.2065 ms/op
+
+OverheadJitting  2: 16 op, 312201.00 ns, 19.5126 us/op
+WorkloadJitting  2: 16 op, 19830270.00 ns, 1.2394 ms/op
+
+WorkloadPilot    1: 16 op, 18856651.00 ns, 1.1785 ms/op
+WorkloadPilot    2: 32 op, 36229518.00 ns, 1.1322 ms/op
+WorkloadPilot    3: 64 op, 68524030.00 ns, 1.0707 ms/op
+WorkloadPilot    4: 128 op, 163772988.00 ns, 1.2795 ms/op
+WorkloadPilot    5: 256 op, 300385720.00 ns, 1.1734 ms/op
+WorkloadPilot    6: 512 op, 678042072.00 ns, 1.3243 ms/op
+
+OverheadWarmup   1: 512 op, 3479.00 ns, 6.7949 ns/op
+OverheadWarmup   2: 512 op, 1365.00 ns, 2.6660 ns/op
+OverheadWarmup   3: 512 op, 1167.00 ns, 2.2793 ns/op
+OverheadWarmup   4: 512 op, 1137.00 ns, 2.2207 ns/op
+OverheadWarmup   5: 512 op, 1276.00 ns, 2.4922 ns/op
+OverheadWarmup   6: 512 op, 1336.00 ns, 2.6094 ns/op
+OverheadWarmup   7: 512 op, 1296.00 ns, 2.5313 ns/op
+OverheadWarmup   8: 512 op, 1236.00 ns, 2.4141 ns/op
+OverheadWarmup   9: 512 op, 1854.00 ns, 3.6211 ns/op
+OverheadWarmup  10: 512 op, 1356.00 ns, 2.6484 ns/op
+
+OverheadActual   1: 512 op, 1675.00 ns, 3.2715 ns/op
+OverheadActual   2: 512 op, 1336.00 ns, 2.6094 ns/op
+OverheadActual   3: 512 op, 1445.00 ns, 2.8223 ns/op
+OverheadActual   4: 512 op, 1346.00 ns, 2.6289 ns/op
+OverheadActual   5: 512 op, 1226.00 ns, 2.3945 ns/op
+OverheadActual   6: 512 op, 1366.00 ns, 2.6680 ns/op
+OverheadActual   7: 512 op, 1197.00 ns, 2.3379 ns/op
+OverheadActual   8: 512 op, 1216.00 ns, 2.3750 ns/op
+OverheadActual   9: 512 op, 1197.00 ns, 2.3379 ns/op
+OverheadActual  10: 512 op, 1456.00 ns, 2.8438 ns/op
+OverheadActual  11: 512 op, 1236.00 ns, 2.4141 ns/op
+OverheadActual  12: 512 op, 1206.00 ns, 2.3555 ns/op
+OverheadActual  13: 512 op, 1196.00 ns, 2.3359 ns/op
+OverheadActual  14: 512 op, 1734.00 ns, 3.3867 ns/op
+OverheadActual  15: 512 op, 1396.00 ns, 2.7266 ns/op
+OverheadActual  16: 512 op, 1336.00 ns, 2.6094 ns/op
+OverheadActual  17: 512 op, 1186.00 ns, 2.3164 ns/op
+OverheadActual  18: 512 op, 1226.00 ns, 2.3945 ns/op
+OverheadActual  19: 512 op, 1216.00 ns, 2.3750 ns/op
+OverheadActual  20: 512 op, 1246.00 ns, 2.4336 ns/op
+
+WorkloadWarmup   1: 512 op, 569823115.00 ns, 1.1129 ms/op
+WorkloadWarmup   2: 512 op, 676830093.00 ns, 1.3219 ms/op
+WorkloadWarmup   3: 512 op, 764960737.00 ns, 1.4941 ms/op
+WorkloadWarmup   4: 512 op, 742797601.00 ns, 1.4508 ms/op
+WorkloadWarmup   5: 512 op, 715329749.00 ns, 1.3971 ms/op
+
+// BeforeActualRun
+WorkloadActual   1: 512 op, 664889876.00 ns, 1.2986 ms/op
+WorkloadActual   2: 512 op, 675452993.00 ns, 1.3192 ms/op
+WorkloadActual   3: 512 op, 641249669.00 ns, 1.2524 ms/op
+WorkloadActual   4: 512 op, 635305264.00 ns, 1.2408 ms/op
+WorkloadActual   5: 512 op, 660277193.00 ns, 1.2896 ms/op
+WorkloadActual   6: 512 op, 639629120.00 ns, 1.2493 ms/op
+WorkloadActual   7: 512 op, 614944910.00 ns, 1.2011 ms/op
+WorkloadActual   8: 512 op, 702867714.00 ns, 1.3728 ms/op
+WorkloadActual   9: 512 op, 641865777.00 ns, 1.2536 ms/op
+WorkloadActual  10: 512 op, 691447248.00 ns, 1.3505 ms/op
+WorkloadActual  11: 512 op, 896884229.00 ns, 1.7517 ms/op
+WorkloadActual  12: 512 op, 776069297.00 ns, 1.5158 ms/op
+WorkloadActual  13: 512 op, 815117925.00 ns, 1.5920 ms/op
+WorkloadActual  14: 512 op, 749060220.00 ns, 1.4630 ms/op
+WorkloadActual  15: 512 op, 702106293.00 ns, 1.3713 ms/op
+
+// AfterActualRun
+WorkloadResult   1: 512 op, 664888635.00 ns, 1.2986 ms/op
+WorkloadResult   2: 512 op, 675451752.00 ns, 1.3192 ms/op
+WorkloadResult   3: 512 op, 641248428.00 ns, 1.2524 ms/op
+WorkloadResult   4: 512 op, 635304023.00 ns, 1.2408 ms/op
+WorkloadResult   5: 512 op, 660275952.00 ns, 1.2896 ms/op
+WorkloadResult   6: 512 op, 639627879.00 ns, 1.2493 ms/op
+WorkloadResult   7: 512 op, 614943669.00 ns, 1.2011 ms/op
+WorkloadResult   8: 512 op, 702866473.00 ns, 1.3728 ms/op
+WorkloadResult   9: 512 op, 641864536.00 ns, 1.2536 ms/op
+WorkloadResult  10: 512 op, 691446007.00 ns, 1.3505 ms/op
+WorkloadResult  11: 512 op, 776068056.00 ns, 1.5158 ms/op
+WorkloadResult  12: 512 op, 815116684.00 ns, 1.5920 ms/op
+WorkloadResult  13: 512 op, 749058979.00 ns, 1.4630 ms/op
+WorkloadResult  14: 512 op, 702105052.00 ns, 1.3713 ms/op
+// GC:  0 0 0 1294336 512
+// Threading:  1025 103 512
+
+// AfterAll
+// Benchmark Process 97239 has exited with code 0.
+
+Mean = 1.341 ms, StdErr = 0.030 ms (2.27%), N = 14, StdDev = 0.114 ms
+Min = 1.201 ms, Q1 = 1.253 ms, Median = 1.309 ms, Q3 = 1.372 ms, Max = 1.592 ms
+IQR = 0.120 ms, LowerFence = 1.073 ms, UpperFence = 1.552 ms
+ConfidenceInterval = [1.212 ms; 1.469 ms] (CI 99.9%), Margin = 0.129 ms (9.59% of Mean)
+Skewness = 0.82, Kurtosis = 2.47, MValue = 2
+
+// ** Remained 11 (68.8 %) benchmark(s) to run. Estimated finish 2025-11-14 19:17 (0h 5m from now) **
+// **************************
+// Benchmark: CacheBenchmarks.'Redis GET': RedisHazelcast(Runtime=.NET 9.0, IterationCount=15, LaunchCount=1, WarmupCount=5) [PayloadFile=/mnt/(...).json [52]]
+// *** Execute ***
+// Launch: 1 / 1
+// Execute: dotnet Hazedis.Benchmarks-RedisHazelcast-1.dll --anonymousPipes 136 137 --benchmarkName "CacheBenchmarks.RedisReadAsync(PayloadFile: \"/mnt/c/workspace/hazedis/payloads/payload-large.json\")" --job RedisHazelcast --benchmarkId 5 in /mnt/c/workspace/hazedis/src/Hazedis.Benchmarks/bin/Release/net9.0/Hazedis.Benchmarks-RedisHazelcast-1/bin/Release/net9.0
+// Failed to set up high priority (Permission denied). In order to run benchmarks with high priority, make sure you have the right permissions.
+// BeforeAnythingElse
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.15.6
+// Runtime=.NET 9.0.10 (9.0.10, 9.0.1025.47515), X64 RyuJIT x86-64-v3
+// GC=Concurrent Workstation
+// HardwareIntrinsics=AVX2+BMI1+BMI2+F16C+FMA+LZCNT+MOVBE,AVX,SSE3+SSSE3+SSE4.1+SSE4.2+POPCNT,X86Base+SSE+SSE2,AES+PCLMUL VectorSize=256
+// Job: RedisHazelcast(IterationCount=15, LaunchCount=1, WarmupCount=5)
+
+OverheadJitting  1: 1 op, 157670.00 ns, 157.6700 us/op
+WorkloadJitting  1: 1 op, 3369633.00 ns, 3.3696 ms/op
+
+OverheadJitting  2: 16 op, 190372.00 ns, 11.8983 us/op
+WorkloadJitting  2: 16 op, 12860534.00 ns, 803.7834 us/op
+
+WorkloadPilot    1: 16 op, 11583894.00 ns, 723.9934 us/op
+WorkloadPilot    2: 32 op, 21154909.00 ns, 661.0909 us/op
+WorkloadPilot    3: 64 op, 41007135.00 ns, 640.7365 us/op
+WorkloadPilot    4: 128 op, 80561847.00 ns, 629.3894 us/op
+WorkloadPilot    5: 256 op, 166721967.00 ns, 651.2577 us/op
+WorkloadPilot    6: 512 op, 334109176.00 ns, 652.5570 us/op
+WorkloadPilot    7: 1024 op, 661295679.00 ns, 645.7966 us/op
+
+OverheadWarmup   1: 1024 op, 3727.00 ns, 3.6396 ns/op
+OverheadWarmup   2: 1024 op, 2731.00 ns, 2.6670 ns/op
+OverheadWarmup   3: 1024 op, 2222.00 ns, 2.1699 ns/op
+OverheadWarmup   4: 1024 op, 2013.00 ns, 1.9658 ns/op
+OverheadWarmup   5: 1024 op, 1864.00 ns, 1.8203 ns/op
+OverheadWarmup   6: 1024 op, 1913.00 ns, 1.8682 ns/op
+OverheadWarmup   7: 1024 op, 2022.00 ns, 1.9746 ns/op
+OverheadWarmup   8: 1024 op, 2102.00 ns, 2.0527 ns/op
+OverheadWarmup   9: 1024 op, 3319.00 ns, 3.2412 ns/op
+OverheadWarmup  10: 1024 op, 2112.00 ns, 2.0625 ns/op
+
+OverheadActual   1: 1024 op, 2023.00 ns, 1.9756 ns/op
+OverheadActual   2: 1024 op, 2232.00 ns, 2.1797 ns/op
+OverheadActual   3: 1024 op, 2063.00 ns, 2.0146 ns/op
+OverheadActual   4: 1024 op, 2172.00 ns, 2.1211 ns/op
+OverheadActual   5: 1024 op, 2132.00 ns, 2.0820 ns/op
+OverheadActual   6: 1024 op, 2133.00 ns, 2.0830 ns/op
+OverheadActual   7: 1024 op, 2013.00 ns, 1.9658 ns/op
+OverheadActual   8: 1024 op, 2053.00 ns, 2.0049 ns/op
+OverheadActual   9: 1024 op, 2132.00 ns, 2.0820 ns/op
+OverheadActual  10: 1024 op, 2113.00 ns, 2.0635 ns/op
+OverheadActual  11: 1024 op, 2242.00 ns, 2.1895 ns/op
+OverheadActual  12: 1024 op, 2112.00 ns, 2.0625 ns/op
+OverheadActual  13: 1024 op, 2113.00 ns, 2.0635 ns/op
+OverheadActual  14: 1024 op, 1853.00 ns, 1.8096 ns/op
+OverheadActual  15: 1024 op, 2103.00 ns, 2.0537 ns/op
+
+WorkloadWarmup   1: 1024 op, 786791290.00 ns, 768.3509 us/op
+WorkloadWarmup   2: 1024 op, 786810570.00 ns, 768.3697 us/op
+WorkloadWarmup   3: 1024 op, 812104047.00 ns, 793.0704 us/op
+WorkloadWarmup   4: 1024 op, 758074557.00 ns, 740.3072 us/op
+WorkloadWarmup   5: 1024 op, 757059888.00 ns, 739.3163 us/op
+
+// BeforeActualRun
+WorkloadActual   1: 1024 op, 844969743.00 ns, 825.1658 us/op
+WorkloadActual   2: 1024 op, 777285648.00 ns, 759.0680 us/op
+WorkloadActual   3: 1024 op, 806663595.00 ns, 787.7574 us/op
+WorkloadActual   4: 1024 op, 808519154.00 ns, 789.5695 us/op
+WorkloadActual   5: 1024 op, 776656113.00 ns, 758.4532 us/op
+WorkloadActual   6: 1024 op, 783838955.00 ns, 765.4677 us/op
+WorkloadActual   7: 1024 op, 793877523.00 ns, 775.2710 us/op
+WorkloadActual   8: 1024 op, 807690427.00 ns, 788.7602 us/op
+WorkloadActual   9: 1024 op, 764561823.00 ns, 746.6424 us/op
+WorkloadActual  10: 1024 op, 677779296.00 ns, 661.8938 us/op
+WorkloadActual  11: 1024 op, 686248844.00 ns, 670.1649 us/op
+WorkloadActual  12: 1024 op, 654911463.00 ns, 639.5620 us/op
+WorkloadActual  13: 1024 op, 694770709.00 ns, 678.4870 us/op
+WorkloadActual  14: 1024 op, 716451979.00 ns, 699.6601 us/op
+WorkloadActual  15: 1024 op, 680676199.00 ns, 664.7229 us/op
+
+// AfterActualRun
+WorkloadResult   1: 1024 op, 844967630.00 ns, 825.1637 us/op
+WorkloadResult   2: 1024 op, 777283535.00 ns, 759.0660 us/op
+WorkloadResult   3: 1024 op, 806661482.00 ns, 787.7554 us/op
+WorkloadResult   4: 1024 op, 808517041.00 ns, 789.5674 us/op
+WorkloadResult   5: 1024 op, 776654000.00 ns, 758.4512 us/op
+WorkloadResult   6: 1024 op, 783836842.00 ns, 765.4657 us/op
+WorkloadResult   7: 1024 op, 793875410.00 ns, 775.2690 us/op
+WorkloadResult   8: 1024 op, 807688314.00 ns, 788.7581 us/op
+WorkloadResult   9: 1024 op, 764559710.00 ns, 746.6403 us/op
+WorkloadResult  10: 1024 op, 677777183.00 ns, 661.8918 us/op
+WorkloadResult  11: 1024 op, 686246731.00 ns, 670.1628 us/op
+WorkloadResult  12: 1024 op, 654909350.00 ns, 639.5599 us/op
+WorkloadResult  13: 1024 op, 694768596.00 ns, 678.4850 us/op
+WorkloadResult  14: 1024 op, 716449866.00 ns, 699.6581 us/op
+WorkloadResult  15: 1024 op, 680674086.00 ns, 664.7208 us/op
+// GC:  145 145 145 591704632 1024
+// Threading:  4568 2672 1024
+
+// AfterAll
+// Benchmark Process 97379 has exited with code 0.
+
+Mean = 734.041 μs, StdErr = 15.216 μs (2.07%), N = 15, StdDev = 58.931 μs
+Min = 639.560 μs, Q1 = 674.324 μs, Median = 758.451 μs, Q3 = 781.512 μs, Max = 825.164 μs
+IQR = 107.188 μs, LowerFence = 513.541 μs, UpperFence = 942.295 μs
+ConfidenceInterval = [671.040 μs; 797.042 μs] (CI 99.9%), Margin = 63.001 μs (8.58% of Mean)
+Skewness = -0.21, Kurtosis = 1.43, MValue = 3.5
+
+// ** Remained 10 (62.5 %) benchmark(s) to run. Estimated finish 2025-11-14 19:17 (0h 5m from now) **
+// **************************
+// Benchmark: CacheBenchmarks.'Hazelcast PUT': RedisHazelcast(Runtime=.NET 9.0, IterationCount=15, LaunchCount=1, WarmupCount=5) [PayloadFile=/mnt/(...).json [52]]
+// *** Execute ***
+// Launch: 1 / 1
+// Execute: dotnet Hazedis.Benchmarks-RedisHazelcast-1.dll --anonymousPipes 136 137 --benchmarkName "CacheBenchmarks.HazelcastWriteAsync(PayloadFile: \"/mnt/c/workspace/hazedis/payloads/payload-large.json\")" --job RedisHazelcast --benchmarkId 6 in /mnt/c/workspace/hazedis/src/Hazedis.Benchmarks/bin/Release/net9.0/Hazedis.Benchmarks-RedisHazelcast-1/bin/Release/net9.0
+// Failed to set up high priority (Permission denied). In order to run benchmarks with high priority, make sure you have the right permissions.
+// BeforeAnythingElse
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.15.6
+// Runtime=.NET 9.0.10 (9.0.10, 9.0.1025.47515), X64 RyuJIT x86-64-v3
+// GC=Concurrent Workstation
+// HardwareIntrinsics=AVX2+BMI1+BMI2+F16C+FMA+LZCNT+MOVBE,AVX,SSE3+SSSE3+SSE4.1+SSE4.2+POPCNT,X86Base+SSE+SSE2,AES+PCLMUL VectorSize=256
+// Job: RedisHazelcast(IterationCount=15, LaunchCount=1, WarmupCount=5)
+
+OverheadJitting  1: 1 op, 186237.00 ns, 186.2370 us/op
+WorkloadJitting  1: 1 op, 2118304.00 ns, 2.1183 ms/op
+
+OverheadJitting  2: 16 op, 183948.00 ns, 11.4968 us/op
+WorkloadJitting  2: 16 op, 17104753.00 ns, 1.0690 ms/op
+
+WorkloadPilot    1: 16 op, 16503474.00 ns, 1.0315 ms/op
+WorkloadPilot    2: 32 op, 28836267.00 ns, 901.1333 us/op
+WorkloadPilot    3: 64 op, 54192593.00 ns, 846.7593 us/op
+WorkloadPilot    4: 128 op, 121908924.00 ns, 952.4135 us/op
+WorkloadPilot    5: 256 op, 203961426.00 ns, 796.7243 us/op
+WorkloadPilot    6: 512 op, 401933361.00 ns, 785.0261 us/op
+WorkloadPilot    7: 1024 op, 764179776.00 ns, 746.2693 us/op
+
+OverheadWarmup   1: 1024 op, 3282.00 ns, 3.2051 ns/op
+OverheadWarmup   2: 1024 op, 1810.00 ns, 1.7676 ns/op
+OverheadWarmup   3: 1024 op, 1691.00 ns, 1.6514 ns/op
+OverheadWarmup   4: 1024 op, 1840.00 ns, 1.7969 ns/op
+OverheadWarmup   5: 1024 op, 1910.00 ns, 1.8652 ns/op
+OverheadWarmup   6: 1024 op, 1731.00 ns, 1.6904 ns/op
+OverheadWarmup   7: 1024 op, 1731.00 ns, 1.6904 ns/op
+OverheadWarmup   8: 1024 op, 2178.00 ns, 2.1270 ns/op
+
+OverheadActual   1: 1024 op, 1810.00 ns, 1.7676 ns/op
+OverheadActual   2: 1024 op, 1860.00 ns, 1.8164 ns/op
+OverheadActual   3: 1024 op, 1860.00 ns, 1.8164 ns/op
+OverheadActual   4: 1024 op, 3004.00 ns, 2.9336 ns/op
+OverheadActual   5: 1024 op, 1910.00 ns, 1.8652 ns/op
+OverheadActual   6: 1024 op, 3302.00 ns, 3.2246 ns/op
+OverheadActual   7: 1024 op, 1761.00 ns, 1.7197 ns/op
+OverheadActual   8: 1024 op, 1791.00 ns, 1.7490 ns/op
+OverheadActual   9: 1024 op, 2964.00 ns, 2.8945 ns/op
+OverheadActual  10: 1024 op, 2417.00 ns, 2.3604 ns/op
+OverheadActual  11: 1024 op, 1870.00 ns, 1.8262 ns/op
+OverheadActual  12: 1024 op, 1860.00 ns, 1.8164 ns/op
+OverheadActual  13: 1024 op, 1820.00 ns, 1.7773 ns/op
+OverheadActual  14: 1024 op, 2208.00 ns, 2.1563 ns/op
+OverheadActual  15: 1024 op, 2208.00 ns, 2.1563 ns/op
+OverheadActual  16: 1024 op, 1880.00 ns, 1.8359 ns/op
+OverheadActual  17: 1024 op, 1781.00 ns, 1.7393 ns/op
+OverheadActual  18: 1024 op, 1880.00 ns, 1.8359 ns/op
+OverheadActual  19: 1024 op, 2198.00 ns, 2.1465 ns/op
+OverheadActual  20: 1024 op, 1850.00 ns, 1.8066 ns/op
+
+WorkloadWarmup   1: 1024 op, 753005505.00 ns, 735.3569 us/op
+WorkloadWarmup   2: 1024 op, 740342989.00 ns, 722.9912 us/op
+WorkloadWarmup   3: 1024 op, 736529781.00 ns, 719.2674 us/op
+WorkloadWarmup   4: 1024 op, 758765514.00 ns, 740.9819 us/op
+WorkloadWarmup   5: 1024 op, 733777932.00 ns, 716.5800 us/op
+
+// BeforeActualRun
+WorkloadActual   1: 1024 op, 765006330.00 ns, 747.0765 us/op
+WorkloadActual   2: 1024 op, 730842897.00 ns, 713.7138 us/op
+WorkloadActual   3: 1024 op, 743167396.00 ns, 725.7494 us/op
+WorkloadActual   4: 1024 op, 786965393.00 ns, 768.5209 us/op
+WorkloadActual   5: 1024 op, 749276710.00 ns, 731.7155 us/op
+WorkloadActual   6: 1024 op, 1035857584.00 ns, 1.0116 ms/op
+WorkloadActual   7: 1024 op, 1007183116.00 ns, 983.5773 us/op
+WorkloadActual   8: 1024 op, 892201378.00 ns, 871.2904 us/op
+WorkloadActual   9: 1024 op, 900605329.00 ns, 879.4974 us/op
+WorkloadActual  10: 1024 op, 915931039.00 ns, 894.4639 us/op
+WorkloadActual  11: 1024 op, 5939713751.00 ns, 5.8005 ms/op
+WorkloadActual  12: 1024 op, 956977885.00 ns, 934.5487 us/op
+WorkloadActual  13: 1024 op, 1137255749.00 ns, 1.1106 ms/op
+WorkloadActual  14: 1024 op, 1347854571.00 ns, 1.3163 ms/op
+WorkloadActual  15: 1024 op, 1058123034.00 ns, 1.0333 ms/op
+
+// AfterActualRun
+WorkloadResult   1: 1024 op, 765004455.00 ns, 747.0747 us/op
+WorkloadResult   2: 1024 op, 730841022.00 ns, 713.7119 us/op
+WorkloadResult   3: 1024 op, 743165521.00 ns, 725.7476 us/op
+WorkloadResult   4: 1024 op, 786963518.00 ns, 768.5191 us/op
+WorkloadResult   5: 1024 op, 749274835.00 ns, 731.7137 us/op
+WorkloadResult   6: 1024 op, 1035855709.00 ns, 1.0116 ms/op
+WorkloadResult   7: 1024 op, 1007181241.00 ns, 983.5754 us/op
+WorkloadResult   8: 1024 op, 892199503.00 ns, 871.2886 us/op
+WorkloadResult   9: 1024 op, 900603454.00 ns, 879.4956 us/op
+WorkloadResult  10: 1024 op, 915929164.00 ns, 894.4621 us/op
+WorkloadResult  11: 1024 op, 956976010.00 ns, 934.5469 us/op
+WorkloadResult  12: 1024 op, 1137253874.00 ns, 1.1106 ms/op
+WorkloadResult  13: 1024 op, 1347852696.00 ns, 1.3163 ms/op
+WorkloadResult  14: 1024 op, 1058121159.00 ns, 1.0333 ms/op
+// GC:  254 253 253 1198554048 1024
+// Threading:  5999 0 1024
+
+// AfterAll
+// Benchmark Process 97530 has exited with code 0.
+
+Mean = 908.707 μs, StdErr = 46.309 μs (5.10%), N = 14, StdDev = 173.273 μs
+Min = 713.712 μs, Q1 = 752.436 μs, Median = 886.979 μs, Q3 = 1,004.577 μs, Max = 1,316.262 μs
+IQR = 252.141 μs, LowerFence = 374.224 μs, UpperFence = 1,382.789 μs
+ConfidenceInterval = [713.244 μs; 1,104.170 μs] (CI 99.9%), Margin = 195.463 μs (21.51% of Mean)
+Skewness = 0.73, Kurtosis = 2.71, MValue = 2.25
+
+// ** Remained 9 (56.2 %) benchmark(s) to run. Estimated finish 2025-11-14 19:17 (0h 4m from now) **
+// **************************
+// Benchmark: CacheBenchmarks.'Hazelcast GET': RedisHazelcast(Runtime=.NET 9.0, IterationCount=15, LaunchCount=1, WarmupCount=5) [PayloadFile=/mnt/(...).json [52]]
+// *** Execute ***
+// Launch: 1 / 1
+// Execute: dotnet Hazedis.Benchmarks-RedisHazelcast-1.dll --anonymousPipes 136 137 --benchmarkName "CacheBenchmarks.HazelcastReadAsync(PayloadFile: \"/mnt/c/workspace/hazedis/payloads/payload-large.json\")" --job RedisHazelcast --benchmarkId 7 in /mnt/c/workspace/hazedis/src/Hazedis.Benchmarks/bin/Release/net9.0/Hazedis.Benchmarks-RedisHazelcast-1/bin/Release/net9.0
+// Failed to set up high priority (Permission denied). In order to run benchmarks with high priority, make sure you have the right permissions.
+// BeforeAnythingElse
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.15.6
+// Runtime=.NET 9.0.10 (9.0.10, 9.0.1025.47515), X64 RyuJIT x86-64-v3
+// GC=Concurrent Workstation
+// HardwareIntrinsics=AVX2+BMI1+BMI2+F16C+FMA+LZCNT+MOVBE,AVX,SSE3+SSSE3+SSE4.1+SSE4.2+POPCNT,X86Base+SSE+SSE2,AES+PCLMUL VectorSize=256
+// Job: RedisHazelcast(IterationCount=15, LaunchCount=1, WarmupCount=5)
+
+OverheadJitting  1: 1 op, 160030.00 ns, 160.0300 us/op
+WorkloadJitting  1: 1 op, 9194059.00 ns, 9.1941 ms/op
+
+OverheadJitting  2: 16 op, 252025.00 ns, 15.7516 us/op
+WorkloadJitting  2: 16 op, 26280339.00 ns, 1.6425 ms/op
+
+WorkloadPilot    1: 16 op, 26140128.00 ns, 1.6338 ms/op
+WorkloadPilot    2: 32 op, 47451024.00 ns, 1.4828 ms/op
+WorkloadPilot    3: 64 op, 112650933.00 ns, 1.7602 ms/op
+WorkloadPilot    4: 128 op, 186137553.00 ns, 1.4542 ms/op
+WorkloadPilot    5: 256 op, 375953049.00 ns, 1.4686 ms/op
+WorkloadPilot    6: 512 op, 686691513.00 ns, 1.3412 ms/op
+
+OverheadWarmup   1: 512 op, 3389.00 ns, 6.6191 ns/op
+OverheadWarmup   2: 512 op, 2043.00 ns, 3.9902 ns/op
+OverheadWarmup   3: 512 op, 1884.00 ns, 3.6797 ns/op
+OverheadWarmup   4: 512 op, 2033.00 ns, 3.9707 ns/op
+OverheadWarmup   5: 512 op, 2293.00 ns, 4.4785 ns/op
+OverheadWarmup   6: 512 op, 2213.00 ns, 4.3223 ns/op
+OverheadWarmup   7: 512 op, 2054.00 ns, 4.0117 ns/op
+OverheadWarmup   8: 512 op, 2054.00 ns, 4.0117 ns/op
+OverheadWarmup   9: 512 op, 3200.00 ns, 6.2500 ns/op
+
+OverheadActual   1: 512 op, 2781.00 ns, 5.4316 ns/op
+OverheadActual   2: 512 op, 2203.00 ns, 4.3027 ns/op
+OverheadActual   3: 512 op, 2103.00 ns, 4.1074 ns/op
+OverheadActual   4: 512 op, 1874.00 ns, 3.6602 ns/op
+OverheadActual   5: 512 op, 1864.00 ns, 3.6406 ns/op
+OverheadActual   6: 512 op, 1934.00 ns, 3.7773 ns/op
+OverheadActual   7: 512 op, 1884.00 ns, 3.6797 ns/op
+OverheadActual   8: 512 op, 2532.00 ns, 4.9453 ns/op
+OverheadActual   9: 512 op, 1814.00 ns, 3.5430 ns/op
+OverheadActual  10: 512 op, 2064.00 ns, 4.0313 ns/op
+OverheadActual  11: 512 op, 2961.00 ns, 5.7832 ns/op
+OverheadActual  12: 512 op, 2063.00 ns, 4.0293 ns/op
+OverheadActual  13: 512 op, 1874.00 ns, 3.6602 ns/op
+OverheadActual  14: 512 op, 1934.00 ns, 3.7773 ns/op
+OverheadActual  15: 512 op, 2173.00 ns, 4.2441 ns/op
+OverheadActual  16: 512 op, 2591.00 ns, 5.0605 ns/op
+OverheadActual  17: 512 op, 2711.00 ns, 5.2949 ns/op
+OverheadActual  18: 512 op, 3130.00 ns, 6.1133 ns/op
+OverheadActual  19: 512 op, 1775.00 ns, 3.4668 ns/op
+OverheadActual  20: 512 op, 2113.00 ns, 4.1270 ns/op
+
+WorkloadWarmup   1: 512 op, 619568471.00 ns, 1.2101 ms/op
+WorkloadWarmup   2: 512 op, 650445829.00 ns, 1.2704 ms/op
+WorkloadWarmup   3: 512 op, 618043402.00 ns, 1.2071 ms/op
+WorkloadWarmup   4: 512 op, 612530308.00 ns, 1.1963 ms/op
+WorkloadWarmup   5: 512 op, 582928913.00 ns, 1.1385 ms/op
+
+// BeforeActualRun
+WorkloadActual   1: 512 op, 642310612.00 ns, 1.2545 ms/op
+WorkloadActual   2: 512 op, 587116824.00 ns, 1.1467 ms/op
+WorkloadActual   3: 512 op, 631446090.00 ns, 1.2333 ms/op
+WorkloadActual   4: 512 op, 635661696.00 ns, 1.2415 ms/op
+WorkloadActual   5: 512 op, 614008667.00 ns, 1.1992 ms/op
+WorkloadActual   6: 512 op, 654503738.00 ns, 1.2783 ms/op
+WorkloadActual   7: 512 op, 598381611.00 ns, 1.1687 ms/op
+WorkloadActual   8: 512 op, 624214943.00 ns, 1.2192 ms/op
+WorkloadActual   9: 512 op, 635365062.00 ns, 1.2409 ms/op
+WorkloadActual  10: 512 op, 604931407.00 ns, 1.1815 ms/op
+WorkloadActual  11: 512 op, 2416208045.00 ns, 4.7192 ms/op
+WorkloadActual  12: 512 op, 569508652.00 ns, 1.1123 ms/op
+WorkloadActual  13: 512 op, 610388071.00 ns, 1.1922 ms/op
+WorkloadActual  14: 512 op, 6643270146.00 ns, 12.9751 ms/op
+WorkloadActual  15: 512 op, 123346073.00 ns, 240.9103 us/op
+
+// AfterActualRun
+WorkloadResult   1: 512 op, 642308528.50 ns, 1.2545 ms/op
+WorkloadResult   2: 512 op, 587114740.50 ns, 1.1467 ms/op
+WorkloadResult   3: 512 op, 631444006.50 ns, 1.2333 ms/op
+WorkloadResult   4: 512 op, 635659612.50 ns, 1.2415 ms/op
+WorkloadResult   5: 512 op, 614006583.50 ns, 1.1992 ms/op
+WorkloadResult   6: 512 op, 654501654.50 ns, 1.2783 ms/op
+WorkloadResult   7: 512 op, 598379527.50 ns, 1.1687 ms/op
+WorkloadResult   8: 512 op, 624212859.50 ns, 1.2192 ms/op
+WorkloadResult   9: 512 op, 635362978.50 ns, 1.2409 ms/op
+WorkloadResult  10: 512 op, 604929323.50 ns, 1.1815 ms/op
+WorkloadResult  11: 512 op, 569506568.50 ns, 1.1123 ms/op
+WorkloadResult  12: 512 op, 610385987.50 ns, 1.1922 ms/op
+WorkloadResult  13: 512 op, 123343989.50 ns, 240.9062 us/op
+// GC:  0 0 0 3481600 512
+// Threading:  2048 0 512
+
+// AfterAll
+// Benchmark Process 97684 has exited with code 0.
+
+Mean = 1.131 ms, StdErr = 0.075 ms (6.66%), N = 13, StdDev = 0.272 ms
+Min = 0.241 ms, Q1 = 1.169 ms, Median = 1.199 ms, Q3 = 1.241 ms, Max = 1.278 ms
+IQR = 0.072 ms, LowerFence = 1.060 ms, UpperFence = 1.349 ms
+ConfidenceInterval = [0.806 ms; 1.457 ms] (CI 99.9%), Margin = 0.325 ms (28.74% of Mean)
+Skewness = -2.68, Kurtosis = 8.92, MValue = 2
+
+// ** Remained 8 (50.0 %) benchmark(s) to run. Estimated finish 2025-11-14 19:17 (0h 4m from now) **
+// **************************
+// Benchmark: CacheBenchmarks.'Redis SET': RedisHazelcast(Runtime=.NET 9.0, IterationCount=15, LaunchCount=1, WarmupCount=5) [PayloadFile=/mnt/(...).json [53]]
+// *** Execute ***
+// Launch: 1 / 1
+// Execute: dotnet Hazedis.Benchmarks-RedisHazelcast-1.dll --anonymousPipes 136 137 --benchmarkName "CacheBenchmarks.RedisWriteAsync(PayloadFile: \"/mnt/c/workspace/hazedis/payloads/payload-medium.json\")" --job RedisHazelcast --benchmarkId 8 in /mnt/c/workspace/hazedis/src/Hazedis.Benchmarks/bin/Release/net9.0/Hazedis.Benchmarks-RedisHazelcast-1/bin/Release/net9.0
+// Failed to set up high priority (Permission denied). In order to run benchmarks with high priority, make sure you have the right permissions.
+// BeforeAnythingElse
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.15.6
+// Runtime=.NET 9.0.10 (9.0.10, 9.0.1025.47515), X64 RyuJIT x86-64-v3
+// GC=Concurrent Workstation
+// HardwareIntrinsics=AVX2+BMI1+BMI2+F16C+FMA+LZCNT+MOVBE,AVX,SSE3+SSSE3+SSE4.1+SSE4.2+POPCNT,X86Base+SSE+SSE2,AES+PCLMUL VectorSize=256
+// Job: RedisHazelcast(IterationCount=15, LaunchCount=1, WarmupCount=5)
+
+OverheadJitting  1: 1 op, 140003.00 ns, 140.0030 us/op
+WorkloadJitting  1: 1 op, 1855523.00 ns, 1.8555 ms/op
+
+OverheadJitting  2: 16 op, 175403.00 ns, 10.9627 us/op
+WorkloadJitting  2: 16 op, 9897339.00 ns, 618.5837 us/op
+
+WorkloadPilot    1: 16 op, 8586097.00 ns, 536.6311 us/op
+WorkloadPilot    2: 32 op, 17500637.00 ns, 546.8949 us/op
+WorkloadPilot    3: 64 op, 33388445.00 ns, 521.6945 us/op
+WorkloadPilot    4: 128 op, 65117848.00 ns, 508.7332 us/op
+WorkloadPilot    5: 256 op, 148041415.00 ns, 578.2868 us/op
+WorkloadPilot    6: 512 op, 317972026.00 ns, 621.0391 us/op
+WorkloadPilot    7: 1024 op, 556682728.00 ns, 543.6355 us/op
+
+OverheadWarmup   1: 1024 op, 3737.00 ns, 3.6494 ns/op
+OverheadWarmup   2: 1024 op, 2053.00 ns, 2.0049 ns/op
+OverheadWarmup   3: 1024 op, 1973.00 ns, 1.9268 ns/op
+OverheadWarmup   4: 1024 op, 1974.00 ns, 1.9277 ns/op
+OverheadWarmup   5: 1024 op, 2422.00 ns, 2.3652 ns/op
+OverheadWarmup   6: 1024 op, 2123.00 ns, 2.0732 ns/op
+OverheadWarmup   7: 1024 op, 2063.00 ns, 2.0146 ns/op
+OverheadWarmup   8: 1024 op, 2512.00 ns, 2.4531 ns/op
+OverheadWarmup   9: 1024 op, 2123.00 ns, 2.0732 ns/op
+
+OverheadActual   1: 1024 op, 2073.00 ns, 2.0244 ns/op
+OverheadActual   2: 1024 op, 1974.00 ns, 1.9277 ns/op
+OverheadActual   3: 1024 op, 3170.00 ns, 3.0957 ns/op
+OverheadActual   4: 1024 op, 2482.00 ns, 2.4238 ns/op
+OverheadActual   5: 1024 op, 1993.00 ns, 1.9463 ns/op
+OverheadActual   6: 1024 op, 2173.00 ns, 2.1221 ns/op
+OverheadActual   7: 1024 op, 2093.00 ns, 2.0439 ns/op
+OverheadActual   8: 1024 op, 1983.00 ns, 1.9365 ns/op
+OverheadActual   9: 1024 op, 1984.00 ns, 1.9375 ns/op
+OverheadActual  10: 1024 op, 1954.00 ns, 1.9082 ns/op
+OverheadActual  11: 1024 op, 1914.00 ns, 1.8691 ns/op
+OverheadActual  12: 1024 op, 1953.00 ns, 1.9072 ns/op
+OverheadActual  13: 1024 op, 1943.00 ns, 1.8975 ns/op
+OverheadActual  14: 1024 op, 1894.00 ns, 1.8496 ns/op
+OverheadActual  15: 1024 op, 2004.00 ns, 1.9570 ns/op
+
+WorkloadWarmup   1: 1024 op, 556220277.00 ns, 543.1839 us/op
+WorkloadWarmup   2: 1024 op, 540939442.00 ns, 528.2612 us/op
+WorkloadWarmup   3: 1024 op, 541056769.00 ns, 528.3758 us/op
+WorkloadWarmup   4: 1024 op, 580375373.00 ns, 566.7728 us/op
+WorkloadWarmup   5: 1024 op, 615482668.00 ns, 601.0573 us/op
+
+// BeforeActualRun
+WorkloadActual   1: 1024 op, 546328122.00 ns, 533.5236 us/op
+WorkloadActual   2: 1024 op, 528675289.00 ns, 516.2845 us/op
+WorkloadActual   3: 1024 op, 536187727.00 ns, 523.6208 us/op
+WorkloadActual   4: 1024 op, 552823001.00 ns, 539.8662 us/op
+WorkloadActual   5: 1024 op, 527151908.00 ns, 514.7968 us/op
+WorkloadActual   6: 1024 op, 531351165.00 ns, 518.8976 us/op
+WorkloadActual   7: 1024 op, 592365843.00 ns, 578.4823 us/op
+WorkloadActual   8: 1024 op, 532312587.00 ns, 519.8365 us/op
+WorkloadActual   9: 1024 op, 545122731.00 ns, 532.3464 us/op
+WorkloadActual  10: 1024 op, 562736416.00 ns, 549.5473 us/op
+WorkloadActual  11: 1024 op, 720651043.00 ns, 703.7608 us/op
+WorkloadActual  12: 1024 op, 600386624.00 ns, 586.3151 us/op
+WorkloadActual  13: 1024 op, 573208444.00 ns, 559.7739 us/op
+WorkloadActual  14: 1024 op, 565946016.00 ns, 552.6817 us/op
+WorkloadActual  15: 1024 op, 538709007.00 ns, 526.0830 us/op
+
+// AfterActualRun
+WorkloadResult   1: 1024 op, 546326138.00 ns, 533.5216 us/op
+WorkloadResult   2: 1024 op, 528673305.00 ns, 516.2825 us/op
+WorkloadResult   3: 1024 op, 536185743.00 ns, 523.6189 us/op
+WorkloadResult   4: 1024 op, 552821017.00 ns, 539.8643 us/op
+WorkloadResult   5: 1024 op, 527149924.00 ns, 514.7948 us/op
+WorkloadResult   6: 1024 op, 531349181.00 ns, 518.8957 us/op
+WorkloadResult   7: 1024 op, 592363859.00 ns, 578.4803 us/op
+WorkloadResult   8: 1024 op, 532310603.00 ns, 519.8346 us/op
+WorkloadResult   9: 1024 op, 545120747.00 ns, 532.3445 us/op
+WorkloadResult  10: 1024 op, 562734432.00 ns, 549.5453 us/op
+WorkloadResult  11: 1024 op, 600384640.00 ns, 586.3131 us/op
+WorkloadResult  12: 1024 op, 573206460.00 ns, 559.7719 us/op
+WorkloadResult  13: 1024 op, 565944032.00 ns, 552.6797 us/op
+WorkloadResult  14: 1024 op, 538707023.00 ns, 526.0811 us/op
+// GC:  0 0 0 802816 1024
+// Threading:  1024 33 1024
+
+// AfterAll
+// Benchmark Process 97840 has exited with code 0.
+
+Mean = 539.431 μs, StdErr = 6.147 μs (1.14%), N = 14, StdDev = 22.999 μs
+Min = 514.795 μs, Q1 = 520.781 μs, Median = 532.933 μs, Q3 = 551.896 μs, Max = 586.313 μs
+IQR = 31.115 μs, LowerFence = 474.107 μs, UpperFence = 598.569 μs
+ConfidenceInterval = [513.486 μs; 565.375 μs] (CI 99.9%), Margin = 25.944 μs (4.81% of Mean)
+Skewness = 0.73, Kurtosis = 2.16, MValue = 2
+
+// ** Remained 7 (43.8 %) benchmark(s) to run. Estimated finish 2025-11-14 19:17 (0h 3m from now) **
+// **************************
+// Benchmark: CacheBenchmarks.'Redis GET': RedisHazelcast(Runtime=.NET 9.0, IterationCount=15, LaunchCount=1, WarmupCount=5) [PayloadFile=/mnt/(...).json [53]]
+// *** Execute ***
+// Launch: 1 / 1
+// Execute: dotnet Hazedis.Benchmarks-RedisHazelcast-1.dll --anonymousPipes 136 137 --benchmarkName "CacheBenchmarks.RedisReadAsync(PayloadFile: \"/mnt/c/workspace/hazedis/payloads/payload-medium.json\")" --job RedisHazelcast --benchmarkId 9 in /mnt/c/workspace/hazedis/src/Hazedis.Benchmarks/bin/Release/net9.0/Hazedis.Benchmarks-RedisHazelcast-1/bin/Release/net9.0
+// Failed to set up high priority (Permission denied). In order to run benchmarks with high priority, make sure you have the right permissions.
+// BeforeAnythingElse
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.15.6
+// Runtime=.NET 9.0.10 (9.0.10, 9.0.1025.47515), X64 RyuJIT x86-64-v3
+// GC=Concurrent Workstation
+// HardwareIntrinsics=AVX2+BMI1+BMI2+F16C+FMA+LZCNT+MOVBE,AVX,SSE3+SSSE3+SSE4.1+SSE4.2+POPCNT,X86Base+SSE+SSE2,AES+PCLMUL VectorSize=256
+// Job: RedisHazelcast(IterationCount=15, LaunchCount=1, WarmupCount=5)
+
+OverheadJitting  1: 1 op, 158495.00 ns, 158.4950 us/op
+WorkloadJitting  1: 1 op, 3488109.00 ns, 3.4881 ms/op
+
+OverheadJitting  2: 16 op, 194672.00 ns, 12.1670 us/op
+WorkloadJitting  2: 16 op, 8173661.00 ns, 510.8538 us/op
+
+WorkloadPilot    1: 16 op, 7368345.00 ns, 460.5216 us/op
+WorkloadPilot    2: 32 op, 16603858.00 ns, 518.8706 us/op
+WorkloadPilot    3: 64 op, 33375828.00 ns, 521.4973 us/op
+WorkloadPilot    4: 128 op, 61301254.00 ns, 478.9160 us/op
+WorkloadPilot    5: 256 op, 155066767.00 ns, 605.7296 us/op
+WorkloadPilot    6: 512 op, 294585276.00 ns, 575.3619 us/op
+WorkloadPilot    7: 1024 op, 468369683.00 ns, 457.3923 us/op
+WorkloadPilot    8: 2048 op, 903349799.00 ns, 441.0888 us/op
+
+OverheadWarmup   1: 2048 op, 7433.00 ns, 3.6294 ns/op
+OverheadWarmup   2: 2048 op, 4255.00 ns, 2.0776 ns/op
+OverheadWarmup   3: 2048 op, 4504.00 ns, 2.1992 ns/op
+OverheadWarmup   4: 2048 op, 4016.00 ns, 1.9609 ns/op
+OverheadWarmup   5: 2048 op, 3986.00 ns, 1.9463 ns/op
+OverheadWarmup   6: 2048 op, 4255.00 ns, 2.0776 ns/op
+OverheadWarmup   7: 2048 op, 3986.00 ns, 1.9463 ns/op
+
+OverheadActual   1: 2048 op, 4215.00 ns, 2.0581 ns/op
+OverheadActual   2: 2048 op, 4225.00 ns, 2.0630 ns/op
+OverheadActual   3: 2048 op, 4315.00 ns, 2.1069 ns/op
+OverheadActual   4: 2048 op, 4314.00 ns, 2.1064 ns/op
+OverheadActual   5: 2048 op, 4185.00 ns, 2.0435 ns/op
+OverheadActual   6: 2048 op, 4036.00 ns, 1.9707 ns/op
+OverheadActual   7: 2048 op, 4086.00 ns, 1.9951 ns/op
+OverheadActual   8: 2048 op, 5899.00 ns, 2.8804 ns/op
+OverheadActual   9: 2048 op, 4275.00 ns, 2.0874 ns/op
+OverheadActual  10: 2048 op, 4135.00 ns, 2.0190 ns/op
+OverheadActual  11: 2048 op, 4963.00 ns, 2.4233 ns/op
+OverheadActual  12: 2048 op, 4863.00 ns, 2.3745 ns/op
+OverheadActual  13: 2048 op, 4175.00 ns, 2.0386 ns/op
+OverheadActual  14: 2048 op, 4913.00 ns, 2.3989 ns/op
+OverheadActual  15: 2048 op, 3926.00 ns, 1.9170 ns/op
+OverheadActual  16: 2048 op, 4135.00 ns, 2.0190 ns/op
+OverheadActual  17: 2048 op, 3986.00 ns, 1.9463 ns/op
+
+WorkloadWarmup   1: 2048 op, 908455344.00 ns, 443.5817 us/op
+WorkloadWarmup   2: 2048 op, 926028971.00 ns, 452.1626 us/op
+WorkloadWarmup   3: 2048 op, 940872529.00 ns, 459.4104 us/op
+WorkloadWarmup   4: 2048 op, 924482763.00 ns, 451.4076 us/op
+WorkloadWarmup   5: 2048 op, 931965743.00 ns, 455.0614 us/op
+
+// BeforeActualRun
+WorkloadActual   1: 2048 op, 906131564.00 ns, 442.4471 us/op
+WorkloadActual   2: 2048 op, 907586939.00 ns, 443.1577 us/op
+WorkloadActual   3: 2048 op, 887825290.00 ns, 433.5084 us/op
+WorkloadActual   4: 2048 op, 944152485.00 ns, 461.0120 us/op
+WorkloadActual   5: 2048 op, 928991986.00 ns, 453.6094 us/op
+WorkloadActual   6: 2048 op, 917560650.00 ns, 448.0277 us/op
+WorkloadActual   7: 2048 op, 1001169690.00 ns, 488.8524 us/op
+WorkloadActual   8: 2048 op, 969477822.00 ns, 473.3778 us/op
+WorkloadActual   9: 2048 op, 985322746.00 ns, 481.1146 us/op
+WorkloadActual  10: 2048 op, 968979499.00 ns, 473.1345 us/op
+WorkloadActual  11: 2048 op, 990663339.00 ns, 483.7223 us/op
+WorkloadActual  12: 2048 op, 890461914.00 ns, 434.7959 us/op
+WorkloadActual  13: 2048 op, 916398445.00 ns, 447.4602 us/op
+WorkloadActual  14: 2048 op, 879900964.00 ns, 429.6391 us/op
+WorkloadActual  15: 2048 op, 1043165639.00 ns, 509.3582 us/op
+
+// AfterActualRun
+WorkloadResult   1: 2048 op, 906127349.00 ns, 442.4450 us/op
+WorkloadResult   2: 2048 op, 907582724.00 ns, 443.1556 us/op
+WorkloadResult   3: 2048 op, 887821075.00 ns, 433.5064 us/op
+WorkloadResult   4: 2048 op, 944148270.00 ns, 461.0099 us/op
+WorkloadResult   5: 2048 op, 928987771.00 ns, 453.6073 us/op
+WorkloadResult   6: 2048 op, 917556435.00 ns, 448.0256 us/op
+WorkloadResult   7: 2048 op, 1001165475.00 ns, 488.8503 us/op
+WorkloadResult   8: 2048 op, 969473607.00 ns, 473.3758 us/op
+WorkloadResult   9: 2048 op, 985318531.00 ns, 481.1126 us/op
+WorkloadResult  10: 2048 op, 968975284.00 ns, 473.1325 us/op
+WorkloadResult  11: 2048 op, 990659124.00 ns, 483.7203 us/op
+WorkloadResult  12: 2048 op, 890457699.00 ns, 434.7938 us/op
+WorkloadResult  13: 2048 op, 916394230.00 ns, 447.4581 us/op
+WorkloadResult  14: 2048 op, 879896749.00 ns, 429.6371 us/op
+WorkloadResult  15: 2048 op, 1043161424.00 ns, 509.3562 us/op
+// GC:  89 89 89 282520080 2048
+// Threading:  4123 566 2048
+
+// AfterAll
+// Benchmark Process 97926 has exited with code 0.
+
+Mean = 460.212 μs, StdErr = 6.103 μs (1.33%), N = 15, StdDev = 23.636 μs
+Min = 429.637 μs, Q1 = 442.800 μs, Median = 453.607 μs, Q3 = 477.244 μs, Max = 509.356 μs
+IQR = 34.444 μs, LowerFence = 391.135 μs, UpperFence = 528.910 μs
+ConfidenceInterval = [434.944 μs; 485.481 μs] (CI 99.9%), Margin = 25.268 μs (5.49% of Mean)
+Skewness = 0.45, Kurtosis = 1.94, MValue = 3
+
+// ** Remained 6 (37.5 %) benchmark(s) to run. Estimated finish 2025-11-14 19:17 (0h 3m from now) **
+// **************************
+// Benchmark: CacheBenchmarks.'Hazelcast PUT': RedisHazelcast(Runtime=.NET 9.0, IterationCount=15, LaunchCount=1, WarmupCount=5) [PayloadFile=/mnt/(...).json [53]]
+// *** Execute ***
+// Launch: 1 / 1
+// Execute: dotnet Hazedis.Benchmarks-RedisHazelcast-1.dll --anonymousPipes 136 137 --benchmarkName "CacheBenchmarks.HazelcastWriteAsync(PayloadFile: \"/mnt/c/workspace/hazedis/payloads/payload-medium.json\")" --job RedisHazelcast --benchmarkId 10 in /mnt/c/workspace/hazedis/src/Hazedis.Benchmarks/bin/Release/net9.0/Hazedis.Benchmarks-RedisHazelcast-1/bin/Release/net9.0
+// Failed to set up high priority (Permission denied). In order to run benchmarks with high priority, make sure you have the right permissions.
+// BeforeAnythingElse
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.15.6
+// Runtime=.NET 9.0.10 (9.0.10, 9.0.1025.47515), X64 RyuJIT x86-64-v3
+// GC=Concurrent Workstation
+// HardwareIntrinsics=AVX2+BMI1+BMI2+F16C+FMA+LZCNT+MOVBE,AVX,SSE3+SSSE3+SSE4.1+SSE4.2+POPCNT,X86Base+SSE+SSE2,AES+PCLMUL VectorSize=256
+// Job: RedisHazelcast(IterationCount=15, LaunchCount=1, WarmupCount=5)
+
+OverheadJitting  1: 1 op, 153055.00 ns, 153.0550 us/op
+WorkloadJitting  1: 1 op, 1198967.00 ns, 1.1990 ms/op
+
+OverheadJitting  2: 16 op, 202174.00 ns, 12.6359 us/op
+WorkloadJitting  2: 16 op, 9160953.00 ns, 572.5596 us/op
+
+WorkloadPilot    1: 16 op, 10913429.00 ns, 682.0893 us/op
+WorkloadPilot    2: 32 op, 19763993.00 ns, 617.6248 us/op
+WorkloadPilot    3: 64 op, 39627137.00 ns, 619.1740 us/op
+WorkloadPilot    4: 128 op, 74305052.00 ns, 580.5082 us/op
+WorkloadPilot    5: 256 op, 146627088.00 ns, 572.7621 us/op
+WorkloadPilot    6: 512 op, 278574257.00 ns, 544.0903 us/op
+WorkloadPilot    7: 1024 op, 529636725.00 ns, 517.2234 us/op
+
+OverheadWarmup   1: 1024 op, 4245.00 ns, 4.1455 ns/op
+OverheadWarmup   2: 1024 op, 2867.00 ns, 2.7998 ns/op
+OverheadWarmup   3: 1024 op, 2637.00 ns, 2.5752 ns/op
+OverheadWarmup   4: 1024 op, 2527.00 ns, 2.4678 ns/op
+OverheadWarmup   5: 1024 op, 2047.00 ns, 1.9990 ns/op
+OverheadWarmup   6: 1024 op, 2217.00 ns, 2.1650 ns/op
+OverheadWarmup   7: 1024 op, 1978.00 ns, 1.9316 ns/op
+OverheadWarmup   8: 1024 op, 1978.00 ns, 1.9316 ns/op
+OverheadWarmup   9: 1024 op, 1868.00 ns, 1.8242 ns/op
+
+OverheadActual   1: 1024 op, 2038.00 ns, 1.9902 ns/op
+OverheadActual   2: 1024 op, 2368.00 ns, 2.3125 ns/op
+OverheadActual   3: 1024 op, 2098.00 ns, 2.0488 ns/op
+OverheadActual   4: 1024 op, 2097.00 ns, 2.0479 ns/op
+OverheadActual   5: 1024 op, 2277.00 ns, 2.2236 ns/op
+OverheadActual   6: 1024 op, 2167.00 ns, 2.1162 ns/op
+OverheadActual   7: 1024 op, 2377.00 ns, 2.3213 ns/op
+OverheadActual   8: 1024 op, 1888.00 ns, 1.8438 ns/op
+OverheadActual   9: 1024 op, 2327.00 ns, 2.2725 ns/op
+OverheadActual  10: 1024 op, 2038.00 ns, 1.9902 ns/op
+OverheadActual  11: 1024 op, 2038.00 ns, 1.9902 ns/op
+OverheadActual  12: 1024 op, 3057.00 ns, 2.9854 ns/op
+OverheadActual  13: 1024 op, 1868.00 ns, 1.8242 ns/op
+OverheadActual  14: 1024 op, 2018.00 ns, 1.9707 ns/op
+OverheadActual  15: 1024 op, 2017.00 ns, 1.9697 ns/op
+OverheadActual  16: 1024 op, 1898.00 ns, 1.8535 ns/op
+OverheadActual  17: 1024 op, 1778.00 ns, 1.7363 ns/op
+OverheadActual  18: 1024 op, 1978.00 ns, 1.9316 ns/op
+OverheadActual  19: 1024 op, 1887.00 ns, 1.8428 ns/op
+OverheadActual  20: 1024 op, 1908.00 ns, 1.8633 ns/op
+
+WorkloadWarmup   1: 1024 op, 554150995.00 ns, 541.1631 us/op
+WorkloadWarmup   2: 1024 op, 544752897.00 ns, 531.9853 us/op
+WorkloadWarmup   3: 1024 op, 517741675.00 ns, 505.6071 us/op
+WorkloadWarmup   4: 1024 op, 455547994.00 ns, 444.8711 us/op
+WorkloadWarmup   5: 1024 op, 444548961.00 ns, 434.1298 us/op
+
+// BeforeActualRun
+WorkloadActual   1: 1024 op, 415869479.00 ns, 406.1225 us/op
+WorkloadActual   2: 1024 op, 402384749.00 ns, 392.9539 us/op
+WorkloadActual   3: 1024 op, 383593727.00 ns, 374.6032 us/op
+WorkloadActual   4: 1024 op, 388767276.00 ns, 379.6555 us/op
+WorkloadActual   5: 1024 op, 412945123.00 ns, 403.2667 us/op
+WorkloadActual   6: 1024 op, 378702492.00 ns, 369.8267 us/op
+WorkloadActual   7: 1024 op, 444895053.00 ns, 434.4678 us/op
+WorkloadActual   8: 1024 op, 469170446.00 ns, 458.1743 us/op
+WorkloadActual   9: 1024 op, 591564088.00 ns, 577.6993 us/op
+WorkloadActual  10: 1024 op, 504739859.00 ns, 492.9100 us/op
+WorkloadActual  11: 1024 op, 459441630.00 ns, 448.6735 us/op
+WorkloadActual  12: 1024 op, 522731400.00 ns, 510.4799 us/op
+WorkloadActual  13: 1024 op, 479654809.00 ns, 468.4129 us/op
+WorkloadActual  14: 1024 op, 451776797.00 ns, 441.1883 us/op
+WorkloadActual  15: 1024 op, 468549401.00 ns, 457.5678 us/op
+
+// AfterActualRun
+WorkloadResult   1: 1024 op, 415867441.00 ns, 406.1205 us/op
+WorkloadResult   2: 1024 op, 402382711.00 ns, 392.9519 us/op
+WorkloadResult   3: 1024 op, 383591689.00 ns, 374.6013 us/op
+WorkloadResult   4: 1024 op, 388765238.00 ns, 379.6536 us/op
+WorkloadResult   5: 1024 op, 412943085.00 ns, 403.2647 us/op
+WorkloadResult   6: 1024 op, 378700454.00 ns, 369.8247 us/op
+WorkloadResult   7: 1024 op, 444893015.00 ns, 434.4658 us/op
+WorkloadResult   8: 1024 op, 469168408.00 ns, 458.1723 us/op
+WorkloadResult   9: 1024 op, 504737821.00 ns, 492.9080 us/op
+WorkloadResult  10: 1024 op, 459439592.00 ns, 448.6715 us/op
+WorkloadResult  11: 1024 op, 522729362.00 ns, 510.4779 us/op
+WorkloadResult  12: 1024 op, 479652771.00 ns, 468.4109 us/op
+WorkloadResult  13: 1024 op, 451774759.00 ns, 441.1863 us/op
+WorkloadResult  14: 1024 op, 468547363.00 ns, 457.5658 us/op
+// GC:  84 84 84 297574112 1024
+// Threading:  4097 0 1024
+
+// AfterAll
+// Benchmark Process 98080 has exited with code 0.
+
+Mean = 431.305 μs, StdErr = 11.910 μs (2.76%), N = 14, StdDev = 44.562 μs
+Min = 369.825 μs, Q1 = 395.530 μs, Median = 437.826 μs, Q3 = 458.021 μs, Max = 510.478 μs
+IQR = 62.491 μs, LowerFence = 301.794 μs, UpperFence = 551.757 μs
+ConfidenceInterval = [381.036 μs; 481.574 μs] (CI 99.9%), Margin = 50.269 μs (11.66% of Mean)
+Skewness = 0.14, Kurtosis = 1.66, MValue = 2
+
+// ** Remained 5 (31.2 %) benchmark(s) to run. Estimated finish 2025-11-14 19:16 (0h 2m from now) **
+// **************************
+// Benchmark: CacheBenchmarks.'Hazelcast GET': RedisHazelcast(Runtime=.NET 9.0, IterationCount=15, LaunchCount=1, WarmupCount=5) [PayloadFile=/mnt/(...).json [53]]
+// *** Execute ***
+// Launch: 1 / 1
+// Execute: dotnet Hazedis.Benchmarks-RedisHazelcast-1.dll --anonymousPipes 136 137 --benchmarkName "CacheBenchmarks.HazelcastReadAsync(PayloadFile: \"/mnt/c/workspace/hazedis/payloads/payload-medium.json\")" --job RedisHazelcast --benchmarkId 11 in /mnt/c/workspace/hazedis/src/Hazedis.Benchmarks/bin/Release/net9.0/Hazedis.Benchmarks-RedisHazelcast-1/bin/Release/net9.0
+// Failed to set up high priority (Permission denied). In order to run benchmarks with high priority, make sure you have the right permissions.
+// BeforeAnythingElse
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.15.6
+// Runtime=.NET 9.0.10 (9.0.10, 9.0.1025.47515), X64 RyuJIT x86-64-v3
+// GC=Concurrent Workstation
+// HardwareIntrinsics=AVX2+BMI1+BMI2+F16C+FMA+LZCNT+MOVBE,AVX,SSE3+SSSE3+SSE4.1+SSE4.2+POPCNT,X86Base+SSE+SSE2,AES+PCLMUL VectorSize=256
+// Job: RedisHazelcast(IterationCount=15, LaunchCount=1, WarmupCount=5)
+
+OverheadJitting  1: 1 op, 164920.00 ns, 164.9200 us/op
+WorkloadJitting  1: 1 op, 6745100.00 ns, 6.7451 ms/op
+
+OverheadJitting  2: 16 op, 196308.00 ns, 12.2693 us/op
+WorkloadJitting  2: 16 op, 11001024.00 ns, 687.5640 us/op
+
+WorkloadPilot    1: 16 op, 9745917.00 ns, 609.1198 us/op
+WorkloadPilot    2: 32 op, 21276015.00 ns, 664.8755 us/op
+WorkloadPilot    3: 64 op, 43038782.00 ns, 672.4810 us/op
+WorkloadPilot    4: 128 op, 86838381.00 ns, 678.4249 us/op
+WorkloadPilot    5: 256 op, 179156658.00 ns, 699.8307 us/op
+WorkloadPilot    6: 512 op, 370147613.00 ns, 722.9446 us/op
+WorkloadPilot    7: 1024 op, 752749423.00 ns, 735.1069 us/op
+
+OverheadWarmup   1: 1024 op, 5648.00 ns, 5.5156 ns/op
+OverheadWarmup   2: 1024 op, 3536.00 ns, 3.4531 ns/op
+OverheadWarmup   3: 1024 op, 3346.00 ns, 3.2676 ns/op
+OverheadWarmup   4: 1024 op, 2321.00 ns, 2.2666 ns/op
+OverheadWarmup   5: 1024 op, 2192.00 ns, 2.1406 ns/op
+OverheadWarmup   6: 1024 op, 2550.00 ns, 2.4902 ns/op
+OverheadWarmup   7: 1024 op, 2858.00 ns, 2.7910 ns/op
+OverheadWarmup   8: 1024 op, 2560.00 ns, 2.5000 ns/op
+OverheadWarmup   9: 1024 op, 2052.00 ns, 2.0039 ns/op
+OverheadWarmup  10: 1024 op, 3855.00 ns, 3.7646 ns/op
+
+OverheadActual   1: 1024 op, 2052.00 ns, 2.0039 ns/op
+OverheadActual   2: 1024 op, 2072.00 ns, 2.0234 ns/op
+OverheadActual   3: 1024 op, 2400.00 ns, 2.3438 ns/op
+OverheadActual   4: 1024 op, 1942.00 ns, 1.8965 ns/op
+OverheadActual   5: 1024 op, 1863.00 ns, 1.8193 ns/op
+OverheadActual   6: 1024 op, 1843.00 ns, 1.7998 ns/op
+OverheadActual   7: 1024 op, 2241.00 ns, 2.1885 ns/op
+OverheadActual   8: 1024 op, 1812.00 ns, 1.7695 ns/op
+OverheadActual   9: 1024 op, 2928.00 ns, 2.8594 ns/op
+OverheadActual  10: 1024 op, 1893.00 ns, 1.8486 ns/op
+OverheadActual  11: 1024 op, 1822.00 ns, 1.7793 ns/op
+OverheadActual  12: 1024 op, 1892.00 ns, 1.8477 ns/op
+OverheadActual  13: 1024 op, 1802.00 ns, 1.7598 ns/op
+OverheadActual  14: 1024 op, 1803.00 ns, 1.7607 ns/op
+OverheadActual  15: 1024 op, 1932.00 ns, 1.8867 ns/op
+OverheadActual  16: 1024 op, 1863.00 ns, 1.8193 ns/op
+OverheadActual  17: 1024 op, 1792.00 ns, 1.7500 ns/op
+OverheadActual  18: 1024 op, 1793.00 ns, 1.7510 ns/op
+OverheadActual  19: 1024 op, 1743.00 ns, 1.7021 ns/op
+OverheadActual  20: 1024 op, 2461.00 ns, 2.4033 ns/op
+
+WorkloadWarmup   1: 1024 op, 667300230.00 ns, 651.6604 us/op
+WorkloadWarmup   2: 1024 op, 808981488.00 ns, 790.0210 us/op
+WorkloadWarmup   3: 1024 op, 690355338.00 ns, 674.1751 us/op
+WorkloadWarmup   4: 1024 op, 593850519.00 ns, 579.9321 us/op
+WorkloadWarmup   5: 1024 op, 627513016.00 ns, 612.8057 us/op
+
+// BeforeActualRun
+WorkloadActual   1: 1024 op, 604458501.00 ns, 590.2915 us/op
+WorkloadActual   2: 1024 op, 624052226.00 ns, 609.4260 us/op
+WorkloadActual   3: 1024 op, 628872540.00 ns, 614.1333 us/op
+WorkloadActual   4: 1024 op, 630735462.00 ns, 615.9526 us/op
+WorkloadActual   5: 1024 op, 5636222860.00 ns, 5.5041 ms/op
+WorkloadActual   6: 1024 op, 640763663.00 ns, 625.7458 us/op
+WorkloadActual   7: 1024 op, 627769138.00 ns, 613.0558 us/op
+WorkloadActual   8: 1024 op, 644061812.00 ns, 628.9666 us/op
+WorkloadActual   9: 1024 op, 396579928.00 ns, 387.2851 us/op
+WorkloadActual  10: 1024 op, 257434612.00 ns, 251.4010 us/op
+WorkloadActual  11: 1024 op, 266843526.00 ns, 260.5894 us/op
+WorkloadActual  12: 1024 op, 236248261.00 ns, 230.7112 us/op
+WorkloadActual  13: 1024 op, 246633994.00 ns, 240.8535 us/op
+WorkloadActual  14: 1024 op, 244636622.00 ns, 238.9030 us/op
+WorkloadActual  15: 1024 op, 234941696.00 ns, 229.4353 us/op
+
+// AfterActualRun
+WorkloadResult   1: 1024 op, 604456623.50 ns, 590.2897 us/op
+WorkloadResult   2: 1024 op, 624050348.50 ns, 609.4242 us/op
+WorkloadResult   3: 1024 op, 628870662.50 ns, 614.1315 us/op
+WorkloadResult   4: 1024 op, 630733584.50 ns, 615.9508 us/op
+WorkloadResult   5: 1024 op, 640761785.50 ns, 625.7439 us/op
+WorkloadResult   6: 1024 op, 627767260.50 ns, 613.0540 us/op
+WorkloadResult   7: 1024 op, 644059934.50 ns, 628.9648 us/op
+WorkloadResult   8: 1024 op, 396578050.50 ns, 387.2833 us/op
+WorkloadResult   9: 1024 op, 257432734.50 ns, 251.3992 us/op
+WorkloadResult  10: 1024 op, 266841648.50 ns, 260.5875 us/op
+WorkloadResult  11: 1024 op, 236246383.50 ns, 230.7094 us/op
+WorkloadResult  12: 1024 op, 246632116.50 ns, 240.8517 us/op
+WorkloadResult  13: 1024 op, 244634744.50 ns, 238.9011 us/op
+WorkloadResult  14: 1024 op, 234939818.50 ns, 229.4334 us/op
+// GC:  0 0 0 6963200 1024
+// Threading:  4096 0 1024
+
+// AfterAll
+// Benchmark Process 98165 has exited with code 0.
+
+Mean = 438.337 μs, StdErr = 49.806 μs (11.36%), N = 14, StdDev = 186.356 μs
+Min = 229.433 μs, Q1 = 243.489 μs, Median = 488.786 μs, Q3 = 613.862 μs, Max = 628.965 μs
+IQR = 370.374 μs, LowerFence = -312.072 μs, UpperFence = 1,169.422 μs
+ConfidenceInterval = [228.116 μs; 648.559 μs] (CI 99.9%), Margin = 210.221 μs (47.96% of Mean)
+Skewness = -0.08, Kurtosis = 0.94, MValue = 4
+
+// ** Remained 4 (25.0 %) benchmark(s) to run. Estimated finish 2025-11-14 19:16 (0h 1m from now) **
+// **************************
+// Benchmark: CacheBenchmarks.'Redis SET': RedisHazelcast(Runtime=.NET 9.0, IterationCount=15, LaunchCount=1, WarmupCount=5) [PayloadFile=/mnt/(...).json [52]]
+// *** Execute ***
+// Launch: 1 / 1
+// Execute: dotnet Hazedis.Benchmarks-RedisHazelcast-1.dll --anonymousPipes 136 137 --benchmarkName "CacheBenchmarks.RedisWriteAsync(PayloadFile: \"/mnt/c/workspace/hazedis/payloads/payload-small.json\")" --job RedisHazelcast --benchmarkId 12 in /mnt/c/workspace/hazedis/src/Hazedis.Benchmarks/bin/Release/net9.0/Hazedis.Benchmarks-RedisHazelcast-1/bin/Release/net9.0
+// Failed to set up high priority (Permission denied). In order to run benchmarks with high priority, make sure you have the right permissions.
+// BeforeAnythingElse
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.15.6
+// Runtime=.NET 9.0.10 (9.0.10, 9.0.1025.47515), X64 RyuJIT x86-64-v3
+// GC=Concurrent Workstation
+// HardwareIntrinsics=AVX2+BMI1+BMI2+F16C+FMA+LZCNT+MOVBE,AVX,SSE3+SSSE3+SSE4.1+SSE4.2+POPCNT,X86Base+SSE+SSE2,AES+PCLMUL VectorSize=256
+// Job: RedisHazelcast(IterationCount=15, LaunchCount=1, WarmupCount=5)
+
+OverheadJitting  1: 1 op, 150566.00 ns, 150.5660 us/op
+WorkloadJitting  1: 1 op, 1428859.00 ns, 1.4289 ms/op
+
+OverheadJitting  2: 16 op, 179062.00 ns, 11.1914 us/op
+WorkloadJitting  2: 16 op, 7034842.00 ns, 439.6776 us/op
+
+WorkloadPilot    1: 16 op, 5563874.00 ns, 347.7421 us/op
+WorkloadPilot    2: 32 op, 12077002.00 ns, 377.4063 us/op
+WorkloadPilot    3: 64 op, 21358729.00 ns, 333.7301 us/op
+WorkloadPilot    4: 128 op, 42730576.00 ns, 333.8326 us/op
+WorkloadPilot    5: 256 op, 86736312.00 ns, 338.8137 us/op
+WorkloadPilot    6: 512 op, 177998513.00 ns, 347.6533 us/op
+WorkloadPilot    7: 1024 op, 359342416.00 ns, 350.9203 us/op
+WorkloadPilot    8: 2048 op, 738005801.00 ns, 360.3544 us/op
+
+OverheadWarmup   1: 2048 op, 5957.00 ns, 2.9087 ns/op
+OverheadWarmup   2: 2048 op, 3955.00 ns, 1.9312 ns/op
+OverheadWarmup   3: 2048 op, 4187.00 ns, 2.0444 ns/op
+OverheadWarmup   4: 2048 op, 4116.00 ns, 2.0098 ns/op
+OverheadWarmup   5: 2048 op, 4056.00 ns, 1.9805 ns/op
+OverheadWarmup   6: 2048 op, 3975.00 ns, 1.9409 ns/op
+OverheadWarmup   7: 2048 op, 4713.00 ns, 2.3013 ns/op
+OverheadWarmup   8: 2048 op, 3955.00 ns, 1.9312 ns/op
+
+OverheadActual   1: 2048 op, 5036.00 ns, 2.4590 ns/op
+OverheadActual   2: 2048 op, 3944.00 ns, 1.9258 ns/op
+OverheadActual   3: 2048 op, 4207.00 ns, 2.0542 ns/op
+OverheadActual   4: 2048 op, 4217.00 ns, 2.0591 ns/op
+OverheadActual   5: 2048 op, 4106.00 ns, 2.0049 ns/op
+OverheadActual   6: 2048 op, 4086.00 ns, 1.9951 ns/op
+OverheadActual   7: 2048 op, 5007.00 ns, 2.4448 ns/op
+OverheadActual   8: 2048 op, 4946.00 ns, 2.4150 ns/op
+OverheadActual   9: 2048 op, 4167.00 ns, 2.0347 ns/op
+OverheadActual  10: 2048 op, 4936.00 ns, 2.4102 ns/op
+OverheadActual  11: 2048 op, 4925.00 ns, 2.4048 ns/op
+OverheadActual  12: 2048 op, 3965.00 ns, 1.9360 ns/op
+OverheadActual  13: 2048 op, 4896.00 ns, 2.3906 ns/op
+OverheadActual  14: 2048 op, 4309.00 ns, 2.1040 ns/op
+OverheadActual  15: 2048 op, 4167.00 ns, 2.0347 ns/op
+OverheadActual  16: 2048 op, 4066.00 ns, 1.9854 ns/op
+OverheadActual  17: 2048 op, 5542.00 ns, 2.7061 ns/op
+OverheadActual  18: 2048 op, 4177.00 ns, 2.0396 ns/op
+OverheadActual  19: 2048 op, 4146.00 ns, 2.0244 ns/op
+OverheadActual  20: 2048 op, 4308.00 ns, 2.1035 ns/op
+
+WorkloadWarmup   1: 2048 op, 675284187.00 ns, 329.7286 us/op
+WorkloadWarmup   2: 2048 op, 669746445.00 ns, 327.0246 us/op
+WorkloadWarmup   3: 2048 op, 666581333.00 ns, 325.4792 us/op
+WorkloadWarmup   4: 2048 op, 669982199.00 ns, 327.1397 us/op
+WorkloadWarmup   5: 2048 op, 655262143.00 ns, 319.9522 us/op
+
+// BeforeActualRun
+WorkloadActual   1: 2048 op, 666898238.00 ns, 325.6339 us/op
+WorkloadActual   2: 2048 op, 654253707.00 ns, 319.4598 us/op
+WorkloadActual   3: 2048 op, 647412063.00 ns, 316.1192 us/op
+WorkloadActual   4: 2048 op, 702464079.00 ns, 343.0000 us/op
+WorkloadActual   5: 2048 op, 655217596.00 ns, 319.9305 us/op
+WorkloadActual   6: 2048 op, 671640578.00 ns, 327.9495 us/op
+WorkloadActual   7: 2048 op, 675859210.00 ns, 330.0094 us/op
+WorkloadActual   8: 2048 op, 672036753.00 ns, 328.1429 us/op
+WorkloadActual   9: 2048 op, 704487356.00 ns, 343.9880 us/op
+WorkloadActual  10: 2048 op, 913914479.00 ns, 446.2473 us/op
+WorkloadActual  11: 2048 op, 741819189.00 ns, 362.2164 us/op
+WorkloadActual  12: 2048 op, 699881795.00 ns, 341.7392 us/op
+WorkloadActual  13: 2048 op, 749140278.00 ns, 365.7912 us/op
+WorkloadActual  14: 2048 op, 581506543.00 ns, 283.9387 us/op
+WorkloadActual  15: 2048 op, 612599945.00 ns, 299.1211 us/op
+
+// AfterActualRun
+WorkloadResult   1: 2048 op, 666894026.00 ns, 325.6318 us/op
+WorkloadResult   2: 2048 op, 654249495.00 ns, 319.4578 us/op
+WorkloadResult   3: 2048 op, 647407851.00 ns, 316.1171 us/op
+WorkloadResult   4: 2048 op, 702459867.00 ns, 342.9980 us/op
+WorkloadResult   5: 2048 op, 655213384.00 ns, 319.9284 us/op
+WorkloadResult   6: 2048 op, 671636366.00 ns, 327.9474 us/op
+WorkloadResult   7: 2048 op, 675854998.00 ns, 330.0073 us/op
+WorkloadResult   8: 2048 op, 672032541.00 ns, 328.1409 us/op
+WorkloadResult   9: 2048 op, 704483144.00 ns, 343.9859 us/op
+WorkloadResult  10: 2048 op, 741814977.00 ns, 362.2143 us/op
+WorkloadResult  11: 2048 op, 699877583.00 ns, 341.7371 us/op
+WorkloadResult  12: 2048 op, 749136066.00 ns, 365.7891 us/op
+WorkloadResult  13: 2048 op, 581502331.00 ns, 283.9367 us/op
+WorkloadResult  14: 2048 op, 612595733.00 ns, 299.1190 us/op
+// GC:  0 0 0 674784 2048
+// Threading:  2055 95 2048
+
+// AfterAll
+// Benchmark Process 98304 has exited with code 0.
+
+Mean = 329.072 μs, StdErr = 5.891 μs (1.79%), N = 14, StdDev = 22.043 μs
+Min = 283.937 μs, Q1 = 319.575 μs, Median = 328.044 μs, Q3 = 342.683 μs, Max = 365.789 μs
+IQR = 23.107 μs, LowerFence = 284.914 μs, UpperFence = 377.344 μs
+ConfidenceInterval = [304.207 μs; 353.938 μs] (CI 99.9%), Margin = 24.866 μs (7.56% of Mean)
+Skewness = -0.19, Kurtosis = 2.46, MValue = 3.14
+
+// ** Remained 3 (18.8 %) benchmark(s) to run. Estimated finish 2025-11-14 19:16 (0h 1m from now) **
+// **************************
+// Benchmark: CacheBenchmarks.'Redis GET': RedisHazelcast(Runtime=.NET 9.0, IterationCount=15, LaunchCount=1, WarmupCount=5) [PayloadFile=/mnt/(...).json [52]]
+// *** Execute ***
+// Launch: 1 / 1
+// Execute: dotnet Hazedis.Benchmarks-RedisHazelcast-1.dll --anonymousPipes 136 137 --benchmarkName "CacheBenchmarks.RedisReadAsync(PayloadFile: \"/mnt/c/workspace/hazedis/payloads/payload-small.json\")" --job RedisHazelcast --benchmarkId 13 in /mnt/c/workspace/hazedis/src/Hazedis.Benchmarks/bin/Release/net9.0/Hazedis.Benchmarks-RedisHazelcast-1/bin/Release/net9.0
+// Failed to set up high priority (Permission denied). In order to run benchmarks with high priority, make sure you have the right permissions.
+// BeforeAnythingElse
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.15.6
+// Runtime=.NET 9.0.10 (9.0.10, 9.0.1025.47515), X64 RyuJIT x86-64-v3
+// GC=Concurrent Workstation
+// HardwareIntrinsics=AVX2+BMI1+BMI2+F16C+FMA+LZCNT+MOVBE,AVX,SSE3+SSSE3+SSE4.1+SSE4.2+POPCNT,X86Base+SSE+SSE2,AES+PCLMUL VectorSize=256
+// Job: RedisHazelcast(IterationCount=15, LaunchCount=1, WarmupCount=5)
+
+OverheadJitting  1: 1 op, 144942.00 ns, 144.9420 us/op
+WorkloadJitting  1: 1 op, 3049702.00 ns, 3.0497 ms/op
+
+OverheadJitting  2: 16 op, 170110.00 ns, 10.6319 us/op
+WorkloadJitting  2: 16 op, 5602720.00 ns, 350.1700 us/op
+
+WorkloadPilot    1: 16 op, 4868389.00 ns, 304.2743 us/op
+WorkloadPilot    2: 32 op, 8872654.00 ns, 277.2704 us/op
+WorkloadPilot    3: 64 op, 25547177.00 ns, 399.1746 us/op
+WorkloadPilot    4: 128 op, 35653612.00 ns, 278.5438 us/op
+WorkloadPilot    5: 256 op, 76730662.00 ns, 299.7291 us/op
+WorkloadPilot    6: 512 op, 169696067.00 ns, 331.4376 us/op
+WorkloadPilot    7: 1024 op, 277418986.00 ns, 270.9170 us/op
+WorkloadPilot    8: 2048 op, 508774121.00 ns, 248.4249 us/op
+
+OverheadWarmup   1: 2048 op, 6320.00 ns, 3.0859 ns/op
+OverheadWarmup   2: 2048 op, 3867.00 ns, 1.8882 ns/op
+OverheadWarmup   3: 2048 op, 4018.00 ns, 1.9619 ns/op
+OverheadWarmup   4: 2048 op, 3937.00 ns, 1.9224 ns/op
+OverheadWarmup   5: 2048 op, 4008.00 ns, 1.9570 ns/op
+OverheadWarmup   6: 2048 op, 4048.00 ns, 1.9766 ns/op
+OverheadWarmup   7: 2048 op, 4129.00 ns, 2.0161 ns/op
+OverheadWarmup   8: 2048 op, 4180.00 ns, 2.0410 ns/op
+OverheadWarmup   9: 2048 op, 3937.00 ns, 1.9224 ns/op
+
+OverheadActual   1: 2048 op, 4008.00 ns, 1.9570 ns/op
+OverheadActual   2: 2048 op, 4008.00 ns, 1.9570 ns/op
+OverheadActual   3: 2048 op, 8672.00 ns, 4.2344 ns/op
+OverheadActual   4: 2048 op, 4200.00 ns, 2.0508 ns/op
+OverheadActual   5: 2048 op, 4028.00 ns, 1.9668 ns/op
+OverheadActual   6: 2048 op, 4109.00 ns, 2.0063 ns/op
+OverheadActual   7: 2048 op, 4028.00 ns, 1.9668 ns/op
+OverheadActual   8: 2048 op, 3897.00 ns, 1.9028 ns/op
+OverheadActual   9: 2048 op, 26027.00 ns, 12.7085 ns/op
+OverheadActual  10: 2048 op, 4210.00 ns, 2.0557 ns/op
+OverheadActual  11: 2048 op, 3927.00 ns, 1.9175 ns/op
+OverheadActual  12: 2048 op, 3897.00 ns, 1.9028 ns/op
+OverheadActual  13: 2048 op, 3897.00 ns, 1.9028 ns/op
+OverheadActual  14: 2048 op, 3897.00 ns, 1.9028 ns/op
+OverheadActual  15: 2048 op, 4250.00 ns, 2.0752 ns/op
+
+WorkloadWarmup   1: 2048 op, 502797608.00 ns, 245.5066 us/op
+WorkloadWarmup   2: 2048 op, 500412134.00 ns, 244.3419 us/op
+WorkloadWarmup   3: 2048 op, 497445257.00 ns, 242.8932 us/op
+WorkloadWarmup   4: 2048 op, 490404243.00 ns, 239.4552 us/op
+WorkloadWarmup   5: 2048 op, 507484379.00 ns, 247.7951 us/op
+
+// BeforeActualRun
+WorkloadActual   1: 2048 op, 479731743.00 ns, 234.2440 us/op
+WorkloadActual   2: 2048 op, 494807627.00 ns, 241.6053 us/op
+WorkloadActual   3: 2048 op, 479891219.00 ns, 234.3219 us/op
+WorkloadActual   4: 2048 op, 500189315.00 ns, 244.2331 us/op
+WorkloadActual   5: 2048 op, 508535679.00 ns, 248.3084 us/op
+WorkloadActual   6: 2048 op, 505783123.00 ns, 246.9644 us/op
+WorkloadActual   7: 2048 op, 483781347.00 ns, 236.2214 us/op
+WorkloadActual   8: 2048 op, 540785987.00 ns, 264.0557 us/op
+WorkloadActual   9: 2048 op, 482980904.00 ns, 235.8305 us/op
+WorkloadActual  10: 2048 op, 511286103.00 ns, 249.6514 us/op
+WorkloadActual  11: 2048 op, 506172694.00 ns, 247.1546 us/op
+WorkloadActual  12: 2048 op, 526112443.00 ns, 256.8908 us/op
+WorkloadActual  13: 2048 op, 515931408.00 ns, 251.9196 us/op
+WorkloadActual  14: 2048 op, 522566704.00 ns, 255.1595 us/op
+WorkloadActual  15: 2048 op, 502472497.00 ns, 245.3479 us/op
+
+// AfterActualRun
+WorkloadResult   1: 2048 op, 479727715.00 ns, 234.2420 us/op
+WorkloadResult   2: 2048 op, 494803599.00 ns, 241.6033 us/op
+WorkloadResult   3: 2048 op, 479887191.00 ns, 234.3199 us/op
+WorkloadResult   4: 2048 op, 500185287.00 ns, 244.2311 us/op
+WorkloadResult   5: 2048 op, 508531651.00 ns, 248.3065 us/op
+WorkloadResult   6: 2048 op, 505779095.00 ns, 246.9624 us/op
+WorkloadResult   7: 2048 op, 483777319.00 ns, 236.2194 us/op
+WorkloadResult   8: 2048 op, 540781959.00 ns, 264.0537 us/op
+WorkloadResult   9: 2048 op, 482976876.00 ns, 235.8286 us/op
+WorkloadResult  10: 2048 op, 511282075.00 ns, 249.6495 us/op
+WorkloadResult  11: 2048 op, 506168666.00 ns, 247.1527 us/op
+WorkloadResult  12: 2048 op, 526108415.00 ns, 256.8889 us/op
+WorkloadResult  13: 2048 op, 515927380.00 ns, 251.9177 us/op
+WorkloadResult  14: 2048 op, 522562676.00 ns, 255.1576 us/op
+WorkloadResult  15: 2048 op, 502468469.00 ns, 245.3459 us/op
+// GC:  2 0 0 47316992 2048
+// Threading:  2048 13 2048
+
+// AfterAll
+// Benchmark Process 98441 has exited with code 0.
+
+Mean = 246.125 μs, StdErr = 2.269 μs (0.92%), N = 15, StdDev = 8.786 μs
+Min = 234.242 μs, Q1 = 238.911 μs, Median = 246.962 μs, Q3 = 250.784 μs, Max = 264.054 μs
+IQR = 11.872 μs, LowerFence = 221.103 μs, UpperFence = 268.592 μs
+ConfidenceInterval = [236.732 μs; 255.518 μs] (CI 99.9%), Margin = 9.393 μs (3.82% of Mean)
+Skewness = 0.25, Kurtosis = 2.07, MValue = 2
+
+// ** Remained 2 (12.5 %) benchmark(s) to run. Estimated finish 2025-11-14 19:16 (0h 0m from now) **
+// **************************
+// Benchmark: CacheBenchmarks.'Hazelcast PUT': RedisHazelcast(Runtime=.NET 9.0, IterationCount=15, LaunchCount=1, WarmupCount=5) [PayloadFile=/mnt/(...).json [52]]
+// *** Execute ***
+// Launch: 1 / 1
+// Execute: dotnet Hazedis.Benchmarks-RedisHazelcast-1.dll --anonymousPipes 136 137 --benchmarkName "CacheBenchmarks.HazelcastWriteAsync(PayloadFile: \"/mnt/c/workspace/hazedis/payloads/payload-small.json\")" --job RedisHazelcast --benchmarkId 14 in /mnt/c/workspace/hazedis/src/Hazedis.Benchmarks/bin/Release/net9.0/Hazedis.Benchmarks-RedisHazelcast-1/bin/Release/net9.0
+// Failed to set up high priority (Permission denied). In order to run benchmarks with high priority, make sure you have the right permissions.
+// BeforeAnythingElse
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.15.6
+// Runtime=.NET 9.0.10 (9.0.10, 9.0.1025.47515), X64 RyuJIT x86-64-v3
+// GC=Concurrent Workstation
+// HardwareIntrinsics=AVX2+BMI1+BMI2+F16C+FMA+LZCNT+MOVBE,AVX,SSE3+SSSE3+SSE4.1+SSE4.2+POPCNT,X86Base+SSE+SSE2,AES+PCLMUL VectorSize=256
+// Job: RedisHazelcast(IterationCount=15, LaunchCount=1, WarmupCount=5)
+
+OverheadJitting  1: 1 op, 159881.00 ns, 159.8810 us/op
+WorkloadJitting  1: 1 op, 48469054.00 ns, 48.4691 ms/op
+
+WorkloadPilot    1: 2 op, 92760549.00 ns, 46.3803 ms/op
+WorkloadPilot    2: 3 op, 147567217.00 ns, 49.1891 ms/op
+WorkloadPilot    3: 4 op, 197772255.00 ns, 49.4431 ms/op
+WorkloadPilot    4: 5 op, 248232283.00 ns, 49.6465 ms/op
+WorkloadPilot    5: 6 op, 297419749.00 ns, 49.5700 ms/op
+WorkloadPilot    6: 7 op, 367444223.00 ns, 52.4920 ms/op
+WorkloadPilot    7: 8 op, 407107914.00 ns, 50.8885 ms/op
+WorkloadPilot    8: 9 op, 447577615.00 ns, 49.7308 ms/op
+WorkloadPilot    9: 10 op, 547342928.00 ns, 54.7343 ms/op
+
+WorkloadWarmup   1: 10 op, 517361536.00 ns, 51.7362 ms/op
+WorkloadWarmup   2: 10 op, 497165367.00 ns, 49.7165 ms/op
+WorkloadWarmup   3: 10 op, 517099985.00 ns, 51.7100 ms/op
+WorkloadWarmup   4: 10 op, 497714008.00 ns, 49.7714 ms/op
+WorkloadWarmup   5: 10 op, 497589117.00 ns, 49.7589 ms/op
+
+// BeforeActualRun
+WorkloadActual   1: 10 op, 506307755.00 ns, 50.6308 ms/op
+WorkloadActual   2: 10 op, 517197031.00 ns, 51.7197 ms/op
+WorkloadActual   3: 10 op, 497895365.00 ns, 49.7895 ms/op
+WorkloadActual   4: 10 op, 507719527.00 ns, 50.7720 ms/op
+WorkloadActual   5: 10 op, 517490668.00 ns, 51.7491 ms/op
+WorkloadActual   6: 10 op, 517853726.00 ns, 51.7854 ms/op
+WorkloadActual   7: 10 op, 6707729286.00 ns, 670.7729 ms/op
+WorkloadActual   8: 10 op, 527813813.00 ns, 52.7814 ms/op
+WorkloadActual   9: 10 op, 527632153.00 ns, 52.7632 ms/op
+WorkloadActual  10: 10 op, 517940972.00 ns, 51.7941 ms/op
+WorkloadActual  11: 10 op, 537640101.00 ns, 53.7640 ms/op
+WorkloadActual  12: 10 op, 527681369.00 ns, 52.7681 ms/op
+WorkloadActual  13: 10 op, 547928958.00 ns, 54.7929 ms/op
+WorkloadActual  14: 10 op, 527729108.00 ns, 52.7729 ms/op
+WorkloadActual  15: 10 op, 497461093.00 ns, 49.7461 ms/op
+
+// AfterActualRun
+WorkloadResult   1: 10 op, 506307755.00 ns, 50.6308 ms/op
+WorkloadResult   2: 10 op, 517197031.00 ns, 51.7197 ms/op
+WorkloadResult   3: 10 op, 497895365.00 ns, 49.7895 ms/op
+WorkloadResult   4: 10 op, 507719527.00 ns, 50.7720 ms/op
+WorkloadResult   5: 10 op, 517490668.00 ns, 51.7491 ms/op
+WorkloadResult   6: 10 op, 517853726.00 ns, 51.7854 ms/op
+WorkloadResult   7: 10 op, 527813813.00 ns, 52.7814 ms/op
+WorkloadResult   8: 10 op, 527632153.00 ns, 52.7632 ms/op
+WorkloadResult   9: 10 op, 517940972.00 ns, 51.7941 ms/op
+WorkloadResult  10: 10 op, 537640101.00 ns, 53.7640 ms/op
+WorkloadResult  11: 10 op, 527681369.00 ns, 52.7681 ms/op
+WorkloadResult  12: 10 op, 547928958.00 ns, 54.7929 ms/op
+WorkloadResult  13: 10 op, 527729108.00 ns, 52.7729 ms/op
+WorkloadResult  14: 10 op, 497461093.00 ns, 49.7461 ms/op
+// GC:  0 0 0 602480 10
+// Threading:  40 0 10
+
+// AfterAll
+// Benchmark Process 98536 has exited with code 0.
+
+Mean = 51.974 ms, StdErr = 0.384 ms (0.74%), N = 14, StdDev = 1.437 ms
+Min = 49.746 ms, Q1 = 51.009 ms, Median = 51.790 ms, Q3 = 52.772 ms, Max = 54.793 ms
+IQR = 1.763 ms, LowerFence = 48.365 ms, UpperFence = 55.416 ms
+ConfidenceInterval = [50.352 ms; 53.595 ms] (CI 99.9%), Margin = 1.622 ms (3.12% of Mean)
+Skewness = 0.11, Kurtosis = 2.14, MValue = 2
+
+// ** Remained 1 (6.2 %) benchmark(s) to run. Estimated finish 2025-11-14 19:16 (0h 0m from now) **
+// **************************
+// Benchmark: CacheBenchmarks.'Hazelcast GET': RedisHazelcast(Runtime=.NET 9.0, IterationCount=15, LaunchCount=1, WarmupCount=5) [PayloadFile=/mnt/(...).json [52]]
+// *** Execute ***
+// Launch: 1 / 1
+// Execute: dotnet Hazedis.Benchmarks-RedisHazelcast-1.dll --anonymousPipes 136 137 --benchmarkName "CacheBenchmarks.HazelcastReadAsync(PayloadFile: \"/mnt/c/workspace/hazedis/payloads/payload-small.json\")" --job RedisHazelcast --benchmarkId 15 in /mnt/c/workspace/hazedis/src/Hazedis.Benchmarks/bin/Release/net9.0/Hazedis.Benchmarks-RedisHazelcast-1/bin/Release/net9.0
+// Failed to set up high priority (Permission denied). In order to run benchmarks with high priority, make sure you have the right permissions.
+// BeforeAnythingElse
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.15.6
+// Runtime=.NET 9.0.10 (9.0.10, 9.0.1025.47515), X64 RyuJIT x86-64-v3
+// GC=Concurrent Workstation
+// HardwareIntrinsics=AVX2+BMI1+BMI2+F16C+FMA+LZCNT+MOVBE,AVX,SSE3+SSSE3+SSE4.1+SSE4.2+POPCNT,X86Base+SSE+SSE2,AES+PCLMUL VectorSize=256
+// Job: RedisHazelcast(IterationCount=15, LaunchCount=1, WarmupCount=5)
+
+
+System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation.
+ ---> System.IO.FileNotFoundException: Could not load file or assembly 'Microsoft.Extensions.Configuration.Abstractions, Version=8.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60'. The system cannot find the file specified.
+
+File name: 'Microsoft.Extensions.Configuration.Abstractions, Version=8.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60'
+   at Hazelcast.HazelcastOptionsBuilderBase`2.With(Action`1 configure)
+   at CacheBenchmarks.SetupAsync()
+   at BenchmarkDotNet.Helpers.AwaitHelper.GetResult(Task task)
+   at BenchmarkDotNet.Autogenerated.Runnable_15.<.ctor>b__3_0()
+   at BenchmarkDotNet.Engines.EngineFactory.CreateReadyToRun(EngineParameters engineParameters)
+   at BenchmarkDotNet.Autogenerated.Runnable_15.Run(IHost host, String benchmarkName)
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)
+   at System.Reflection.MethodBaseInvoker.InvokeDirectByRefWithFewArgs(Object obj, Span`1 copyOfArgs, BindingFlags invokeAttr)
+   --- End of inner exception stack trace ---
+   at System.Reflection.MethodBaseInvoker.InvokeDirectByRefWithFewArgs(Object obj, Span`1 copyOfArgs, BindingFlags invokeAttr)
+   at System.Reflection.MethodBaseInvoker.InvokeWithFewArgs(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   at BenchmarkDotNet.Autogenerated.UniqueProgramName.AfterAssemblyLoadingAttached(String[] args)
+// AfterAll
+No Workload Results were obtained from the run.
+// Benchmark Process 98687 has exited with code 255.
+
+// ** Remained 0 (0.0 %) benchmark(s) to run. Estimated finish 2025-11-14 19:16 (0h 0m from now) **
+// ***** BenchmarkRunner: Finish  *****
+
+// * Export *
+  BenchmarkDotNet.Artifacts/results/CacheBenchmarks-report.csv
+  BenchmarkDotNet.Artifacts/results/CacheBenchmarks-report-github.md
+  BenchmarkDotNet.Artifacts/results/CacheBenchmarks-report.html
+  BenchmarkDotNet.Artifacts/results/CacheBenchmarks-report-full.json
+
+// * Detailed results *
+CacheBenchmarks.'Hazelcast GET': RedisHazelcast(Runtime=.NET 9.0, IterationCount=15, LaunchCount=1, WarmupCount=5) [PayloadFile=/mnt/(...).json [52]]
+Runtime = .NET 9.0.10 (9.0.10, 9.0.1025.47515), X64 RyuJIT x86-64-v3; GC = Concurrent Workstation
+There are not any results runs
+
+CacheBenchmarks.'Redis GET': RedisHazelcast(Runtime=.NET 9.0, IterationCount=15, LaunchCount=1, WarmupCount=5) [PayloadFile=/mnt/(...).json [52]]
+Runtime = .NET 9.0.10 (9.0.10, 9.0.1025.47515), X64 RyuJIT x86-64-v3; GC = Concurrent Workstation
+Mean = 246.125 μs, StdErr = 2.269 μs (0.92%), N = 15, StdDev = 8.786 μs
+Min = 234.242 μs, Q1 = 238.911 μs, Median = 246.962 μs, Q3 = 250.784 μs, Max = 264.054 μs
+IQR = 11.872 μs, LowerFence = 221.103 μs, UpperFence = 268.592 μs
+ConfidenceInterval = [236.732 μs; 255.518 μs] (CI 99.9%), Margin = 9.393 μs (3.82% of Mean)
+Skewness = 0.25, Kurtosis = 2.07, MValue = 2
+-------------------- Histogram --------------------
+[233.247 μs ; 243.399 μs) | @@@@@
+[243.399 μs ; 252.750 μs) | @@@@@@@
+[252.750 μs ; 264.281 μs) | @@@
+---------------------------------------------------
+
+CacheBenchmarks.'Redis GET': RedisHazelcast(Runtime=.NET 9.0, IterationCount=15, LaunchCount=1, WarmupCount=5) [PayloadFile=/mnt/(...).json [34]]
+Runtime = .NET 9.0.10 (9.0.10, 9.0.1025.47515), X64 RyuJIT x86-64-v3; GC = Concurrent Workstation
+Mean = 318.522 μs, StdErr = 3.204 μs (1.01%), N = 15, StdDev = 12.409 μs
+Min = 298.142 μs, Q1 = 306.244 μs, Median = 322.965 μs, Q3 = 328.047 μs, Max = 335.435 μs
+IQR = 21.803 μs, LowerFence = 273.540 μs, UpperFence = 360.751 μs
+ConfidenceInterval = [305.255 μs; 331.788 μs] (CI 99.9%), Margin = 13.266 μs (4.17% of Mean)
+Skewness = -0.4, Kurtosis = 1.49, MValue = 3.11
+-------------------- Histogram --------------------
+[296.614 μs ; 309.823 μs) | @@@@@
+[309.823 μs ; 317.622 μs) | 
+[317.622 μs ; 330.830 μs) | @@@@@@@@@
+[330.830 μs ; 342.040 μs) | @
+---------------------------------------------------
+
+CacheBenchmarks.'Redis SET': RedisHazelcast(Runtime=.NET 9.0, IterationCount=15, LaunchCount=1, WarmupCount=5) [PayloadFile=/mnt/(...).json [52]]
+Runtime = .NET 9.0.10 (9.0.10, 9.0.1025.47515), X64 RyuJIT x86-64-v3; GC = Concurrent Workstation
+Mean = 329.072 μs, StdErr = 5.891 μs (1.79%), N = 14, StdDev = 22.043 μs
+Min = 283.937 μs, Q1 = 319.575 μs, Median = 328.044 μs, Q3 = 342.683 μs, Max = 365.789 μs
+IQR = 23.107 μs, LowerFence = 284.914 μs, UpperFence = 377.344 μs
+ConfidenceInterval = [304.207 μs; 353.938 μs] (CI 99.9%), Margin = 24.866 μs (7.56% of Mean)
+Skewness = -0.19, Kurtosis = 2.46, MValue = 3.14
+-------------------- Histogram --------------------
+[279.524 μs ; 303.532 μs) | @@
+[303.532 μs ; 319.224 μs) | @
+[319.224 μs ; 343.232 μs) | @@@@@@@@
+[343.232 μs ; 366.891 μs) | @@@
+---------------------------------------------------
+
+CacheBenchmarks.'Hazelcast PUT': RedisHazelcast(Runtime=.NET 9.0, IterationCount=15, LaunchCount=1, WarmupCount=5) [PayloadFile=/mnt/(...).json [34]]
+Runtime = .NET 9.0.10 (9.0.10, 9.0.1025.47515), X64 RyuJIT x86-64-v3; GC = Concurrent Workstation
+Mean = 385.047 μs, StdErr = 3.467 μs (0.90%), N = 13, StdDev = 12.500 μs
+Min = 361.570 μs, Q1 = 379.565 μs, Median = 387.853 μs, Q3 = 389.514 μs, Max = 406.929 μs
+IQR = 9.948 μs, LowerFence = 364.643 μs, UpperFence = 404.436 μs
+ConfidenceInterval = [370.077 μs; 400.017 μs] (CI 99.9%), Margin = 14.970 μs (3.89% of Mean)
+Skewness = -0.36, Kurtosis = 2.4, MValue = 2
+-------------------- Histogram --------------------
+[354.592 μs ; 369.811 μs) | @@
+[369.811 μs ; 390.937 μs) | @@@@@@@@
+[390.937 μs ; 407.931 μs) | @@@
+---------------------------------------------------
+
+CacheBenchmarks.'Hazelcast PUT': RedisHazelcast(Runtime=.NET 9.0, IterationCount=15, LaunchCount=1, WarmupCount=5) [PayloadFile=/mnt/(...).json [53]]
+Runtime = .NET 9.0.10 (9.0.10, 9.0.1025.47515), X64 RyuJIT x86-64-v3; GC = Concurrent Workstation
+Mean = 431.305 μs, StdErr = 11.910 μs (2.76%), N = 14, StdDev = 44.562 μs
+Min = 369.825 μs, Q1 = 395.530 μs, Median = 437.826 μs, Q3 = 458.021 μs, Max = 510.478 μs
+IQR = 62.491 μs, LowerFence = 301.794 μs, UpperFence = 551.757 μs
+ConfidenceInterval = [381.036 μs; 481.574 μs] (CI 99.9%), Margin = 50.269 μs (11.66% of Mean)
+Skewness = 0.14, Kurtosis = 1.66, MValue = 2
+-------------------- Histogram --------------------
+[363.705 μs ; 412.240 μs) | @@@@@@
+[412.240 μs ; 475.706 μs) | @@@@@@
+[475.706 μs ; 525.960 μs) | @@
+---------------------------------------------------
+
+CacheBenchmarks.'Hazelcast GET': RedisHazelcast(Runtime=.NET 9.0, IterationCount=15, LaunchCount=1, WarmupCount=5) [PayloadFile=/mnt/(...).json [53]]
+Runtime = .NET 9.0.10 (9.0.10, 9.0.1025.47515), X64 RyuJIT x86-64-v3; GC = Concurrent Workstation
+Mean = 438.337 μs, StdErr = 49.806 μs (11.36%), N = 14, StdDev = 186.356 μs
+Min = 229.433 μs, Q1 = 243.489 μs, Median = 488.786 μs, Q3 = 613.862 μs, Max = 628.965 μs
+IQR = 370.374 μs, LowerFence = -312.072 μs, UpperFence = 1,169.422 μs
+ConfidenceInterval = [228.116 μs; 648.559 μs] (CI 99.9%), Margin = 210.221 μs (47.96% of Mean)
+Skewness = -0.08, Kurtosis = 0.94, MValue = 4
+-------------------- Histogram --------------------
+[206.874 μs ; 409.843 μs) | @@@@@@@
+[409.843 μs ; 508.143 μs) | 
+[508.143 μs ; 730.449 μs) | @@@@@@@
+---------------------------------------------------
+
+CacheBenchmarks.'Hazelcast GET': RedisHazelcast(Runtime=.NET 9.0, IterationCount=15, LaunchCount=1, WarmupCount=5) [PayloadFile=/mnt/(...).json [34]]
+Runtime = .NET 9.0.10 (9.0.10, 9.0.1025.47515), X64 RyuJIT x86-64-v3; GC = Concurrent Workstation
+Mean = 438.484 μs, StdErr = 5.344 μs (1.22%), N = 15, StdDev = 20.696 μs
+Min = 401.390 μs, Q1 = 426.784 μs, Median = 431.481 μs, Q3 = 449.703 μs, Max = 482.567 μs
+IQR = 22.920 μs, LowerFence = 392.404 μs, UpperFence = 484.082 μs
+ConfidenceInterval = [416.359 μs; 460.610 μs] (CI 99.9%), Margin = 22.125 μs (5.05% of Mean)
+Skewness = 0.53, Kurtosis = 2.69, MValue = 2
+-------------------- Histogram --------------------
+[390.375 μs ; 412.404 μs) | @
+[412.404 μs ; 439.196 μs) | @@@@@@@@
+[439.196 μs ; 467.016 μs) | @@@@
+[467.016 μs ; 489.044 μs) | @@
+---------------------------------------------------
+
+CacheBenchmarks.'Redis SET': RedisHazelcast(Runtime=.NET 9.0, IterationCount=15, LaunchCount=1, WarmupCount=5) [PayloadFile=/mnt/(...).json [34]]
+Runtime = .NET 9.0.10 (9.0.10, 9.0.1025.47515), X64 RyuJIT x86-64-v3; GC = Concurrent Workstation
+Mean = 445.727 μs, StdErr = 4.521 μs (1.01%), N = 14, StdDev = 16.917 μs
+Min = 420.782 μs, Q1 = 437.246 μs, Median = 443.867 μs, Q3 = 450.928 μs, Max = 478.079 μs
+IQR = 13.682 μs, LowerFence = 416.723 μs, UpperFence = 471.451 μs
+ConfidenceInterval = [426.644 μs; 464.810 μs] (CI 99.9%), Margin = 19.083 μs (4.28% of Mean)
+Skewness = 0.37, Kurtosis = 2.1, MValue = 2
+-------------------- Histogram --------------------
+[416.442 μs ; 434.761 μs) | @@@
+[434.761 μs ; 453.185 μs) | @@@@@@@@
+[453.185 μs ; 463.465 μs) | 
+[463.465 μs ; 481.889 μs) | @@@
+---------------------------------------------------
+
+CacheBenchmarks.'Redis GET': RedisHazelcast(Runtime=.NET 9.0, IterationCount=15, LaunchCount=1, WarmupCount=5) [PayloadFile=/mnt/(...).json [53]]
+Runtime = .NET 9.0.10 (9.0.10, 9.0.1025.47515), X64 RyuJIT x86-64-v3; GC = Concurrent Workstation
+Mean = 460.212 μs, StdErr = 6.103 μs (1.33%), N = 15, StdDev = 23.636 μs
+Min = 429.637 μs, Q1 = 442.800 μs, Median = 453.607 μs, Q3 = 477.244 μs, Max = 509.356 μs
+IQR = 34.444 μs, LowerFence = 391.135 μs, UpperFence = 528.910 μs
+ConfidenceInterval = [434.944 μs; 485.481 μs] (CI 99.9%), Margin = 25.268 μs (5.49% of Mean)
+Skewness = 0.45, Kurtosis = 1.94, MValue = 3
+-------------------- Histogram --------------------
+[429.043 μs ; 454.201 μs) | @@@@@@@@
+[454.201 μs ; 468.413 μs) | @
+[468.413 μs ; 493.570 μs) | @@@@@
+[493.570 μs ; 521.935 μs) | @
+---------------------------------------------------
+
+CacheBenchmarks.'Redis SET': RedisHazelcast(Runtime=.NET 9.0, IterationCount=15, LaunchCount=1, WarmupCount=5) [PayloadFile=/mnt/(...).json [53]]
+Runtime = .NET 9.0.10 (9.0.10, 9.0.1025.47515), X64 RyuJIT x86-64-v3; GC = Concurrent Workstation
+Mean = 539.431 μs, StdErr = 6.147 μs (1.14%), N = 14, StdDev = 22.999 μs
+Min = 514.795 μs, Q1 = 520.781 μs, Median = 532.933 μs, Q3 = 551.896 μs, Max = 586.313 μs
+IQR = 31.115 μs, LowerFence = 474.107 μs, UpperFence = 598.569 μs
+ConfidenceInterval = [513.486 μs; 565.375 μs] (CI 99.9%), Margin = 25.944 μs (4.81% of Mean)
+Skewness = 0.73, Kurtosis = 2.16, MValue = 2
+-------------------- Histogram --------------------
+[511.634 μs ; 536.683 μs) | @@@@@@@@
+[536.683 μs ; 569.872 μs) | @@@@
+[569.872 μs ; 598.838 μs) | @@
+---------------------------------------------------
+
+CacheBenchmarks.'Redis GET': RedisHazelcast(Runtime=.NET 9.0, IterationCount=15, LaunchCount=1, WarmupCount=5) [PayloadFile=/mnt/(...).json [52]]
+Runtime = .NET 9.0.10 (9.0.10, 9.0.1025.47515), X64 RyuJIT x86-64-v3; GC = Concurrent Workstation
+Mean = 734.041 μs, StdErr = 15.216 μs (2.07%), N = 15, StdDev = 58.931 μs
+Min = 639.560 μs, Q1 = 674.324 μs, Median = 758.451 μs, Q3 = 781.512 μs, Max = 825.164 μs
+IQR = 107.188 μs, LowerFence = 513.541 μs, UpperFence = 942.295 μs
+ConfidenceInterval = [671.040 μs; 797.042 μs] (CI 99.9%), Margin = 63.001 μs (8.58% of Mean)
+Skewness = -0.21, Kurtosis = 1.43, MValue = 3.5
+-------------------- Histogram --------------------
+[638.246 μs ; 700.972 μs) | @@@@@@
+[700.972 μs ; 736.741 μs) | 
+[736.741 μs ; 799.467 μs) | @@@@@@@@
+[799.467 μs ; 856.526 μs) | @
+---------------------------------------------------
+
+CacheBenchmarks.'Hazelcast PUT': RedisHazelcast(Runtime=.NET 9.0, IterationCount=15, LaunchCount=1, WarmupCount=5) [PayloadFile=/mnt/(...).json [52]]
+Runtime = .NET 9.0.10 (9.0.10, 9.0.1025.47515), X64 RyuJIT x86-64-v3; GC = Concurrent Workstation
+Mean = 908.707 μs, StdErr = 46.309 μs (5.10%), N = 14, StdDev = 173.273 μs
+Min = 713.712 μs, Q1 = 752.436 μs, Median = 886.979 μs, Q3 = 1,004.577 μs, Max = 1,316.262 μs
+IQR = 252.141 μs, LowerFence = 374.224 μs, UpperFence = 1,382.789 μs
+ConfidenceInterval = [713.244 μs; 1,104.170 μs] (CI 99.9%), Margin = 195.463 μs (21.51% of Mean)
+Skewness = 0.73, Kurtosis = 2.71, MValue = 2.25
+-------------------- Histogram --------------------
+[  709.727 μs ;   898.447 μs) | @@@@@@@@
+[  898.447 μs ; 1,116.933 μs) | @@@@@
+[1,116.933 μs ; 1,221.903 μs) | 
+[1,221.903 μs ; 1,410.622 μs) | @
+---------------------------------------------------
+
+CacheBenchmarks.'Hazelcast GET': RedisHazelcast(Runtime=.NET 9.0, IterationCount=15, LaunchCount=1, WarmupCount=5) [PayloadFile=/mnt/(...).json [52]]
+Runtime = .NET 9.0.10 (9.0.10, 9.0.1025.47515), X64 RyuJIT x86-64-v3; GC = Concurrent Workstation
+Mean = 1.131 ms, StdErr = 0.075 ms (6.66%), N = 13, StdDev = 0.272 ms
+Min = 0.241 ms, Q1 = 1.169 ms, Median = 1.199 ms, Q3 = 1.241 ms, Max = 1.278 ms
+IQR = 0.072 ms, LowerFence = 1.060 ms, UpperFence = 1.349 ms
+ConfidenceInterval = [0.806 ms; 1.457 ms] (CI 99.9%), Margin = 0.325 ms (28.74% of Mean)
+Skewness = -2.68, Kurtosis = 8.92, MValue = 2
+-------------------- Histogram --------------------
+[0.089 ms ; 0.392 ms) | @
+[0.392 ms ; 0.696 ms) | 
+[0.696 ms ; 1.044 ms) | 
+[1.044 ms ; 1.347 ms) | @@@@@@@@@@@@
+---------------------------------------------------
+
+CacheBenchmarks.'Redis SET': RedisHazelcast(Runtime=.NET 9.0, IterationCount=15, LaunchCount=1, WarmupCount=5) [PayloadFile=/mnt/(...).json [52]]
+Runtime = .NET 9.0.10 (9.0.10, 9.0.1025.47515), X64 RyuJIT x86-64-v3; GC = Concurrent Workstation
+Mean = 1.341 ms, StdErr = 0.030 ms (2.27%), N = 14, StdDev = 0.114 ms
+Min = 1.201 ms, Q1 = 1.253 ms, Median = 1.309 ms, Q3 = 1.372 ms, Max = 1.592 ms
+IQR = 0.120 ms, LowerFence = 1.073 ms, UpperFence = 1.552 ms
+ConfidenceInterval = [1.212 ms; 1.469 ms] (CI 99.9%), Margin = 0.129 ms (9.59% of Mean)
+Skewness = 0.82, Kurtosis = 2.47, MValue = 2
+-------------------- Histogram --------------------
+[1.139 ms ; 1.249 ms) | @@
+[1.249 ms ; 1.373 ms) | @@@@@@@@@
+[1.373 ms ; 1.427 ms) | 
+[1.427 ms ; 1.551 ms) | @@
+[1.551 ms ; 1.654 ms) | @
+---------------------------------------------------
+
+CacheBenchmarks.'Hazelcast PUT': RedisHazelcast(Runtime=.NET 9.0, IterationCount=15, LaunchCount=1, WarmupCount=5) [PayloadFile=/mnt/(...).json [52]]
+Runtime = .NET 9.0.10 (9.0.10, 9.0.1025.47515), X64 RyuJIT x86-64-v3; GC = Concurrent Workstation
+Mean = 51.974 ms, StdErr = 0.384 ms (0.74%), N = 14, StdDev = 1.437 ms
+Min = 49.746 ms, Q1 = 51.009 ms, Median = 51.790 ms, Q3 = 52.772 ms, Max = 54.793 ms
+IQR = 1.763 ms, LowerFence = 48.365 ms, UpperFence = 55.416 ms
+ConfidenceInterval = [50.352 ms; 53.595 ms] (CI 99.9%), Margin = 1.622 ms (3.12% of Mean)
+Skewness = 0.11, Kurtosis = 2.14, MValue = 2
+-------------------- Histogram --------------------
+[49.476 ms ; 51.042 ms) | @@@@
+[51.042 ms ; 53.033 ms) | @@@@@@@@
+[53.033 ms ; 55.061 ms) | @@
+---------------------------------------------------
+
+// * Summary *
+
+BenchmarkDotNet v0.15.6, Linux Ubuntu 24.04.1 LTS (Noble Numbat)
+AMD Ryzen 9 5900X 3.69GHz, 1 CPU, 24 logical and 12 physical cores
+.NET SDK 9.0.111
+  [Host]         : .NET 9.0.10 (9.0.10, 9.0.1025.47515), X64 RyuJIT x86-64-v3
+  RedisHazelcast : .NET 9.0.10 (9.0.10, 9.0.1025.47515), X64 RyuJIT x86-64-v3
+
+Job=RedisHazelcast  Runtime=.NET 9.0  IterationCount=15  
+LaunchCount=1  WarmupCount=5  
+
+| Method          | PayloadFile          | Mean        | Error       | StdDev      | Min         | Max         | Rank | Gen0     | Gen1     | Gen2     | Allocated |
+|---------------- |--------------------- |------------:|------------:|------------:|------------:|------------:|-----:|---------:|---------:|---------:|----------:|
+| 'Hazelcast GET' | /mnt/(...).json [52] |          NA |          NA |          NA |          NA |          NA |    ? |       NA |       NA |       NA |        NA |
+| 'Redis GET'     | /mnt/(...).json [52] |    246.1 μs |     9.39 μs |     8.79 μs |    234.2 μs |    264.1 μs |    1 |   0.9766 |        - |        - |   23104 B |
+| 'Redis GET'     | /mnt/(...).json [34] |    318.5 μs |    13.27 μs |    12.41 μs |    298.1 μs |    335.4 μs |    2 |   4.8828 |   0.4883 |        - |   84544 B |
+| 'Redis SET'     | /mnt/(...).json [52] |    329.1 μs |    24.87 μs |    22.04 μs |    283.9 μs |    365.8 μs |    2 |        - |        - |        - |     329 B |
+| 'Hazelcast PUT' | /mnt/(...).json [34] |    385.0 μs |    14.97 μs |    12.50 μs |    361.6 μs |    406.9 μs |    3 |  27.3438 |  27.3438 |  27.3438 |  183199 B |
+| 'Hazelcast PUT' | /mnt/(...).json [53] |    431.3 μs |    50.27 μs |    44.56 μs |    369.8 μs |    510.5 μs |    3 |  82.0313 |  82.0313 |  82.0313 |  290600 B |
+| 'Hazelcast GET' | /mnt/(...).json [53] |    438.3 μs |   210.22 μs |   186.36 μs |    229.4 μs |    629.0 μs |    3 |        - |        - |        - |    6800 B |
+| 'Hazelcast GET' | /mnt/(...).json [34] |    438.5 μs |    22.13 μs |    20.70 μs |    401.4 μs |    482.6 μs |    3 |  51.7578 |  51.7578 |  51.7578 |  260409 B |
+| 'Redis SET'     | /mnt/(...).json [34] |    445.7 μs |    19.08 μs |    16.92 μs |    420.8 μs |    478.1 μs |    3 |        - |        - |        - |     640 B |
+| 'Redis GET'     | /mnt/(...).json [53] |    460.2 μs |    25.27 μs |    23.64 μs |    429.6 μs |    509.4 μs |    3 |  43.4570 |  43.4570 |  43.4570 |  137949 B |
+| 'Redis SET'     | /mnt/(...).json [53] |    539.4 μs |    25.94 μs |    23.00 μs |    514.8 μs |    586.3 μs |    4 |        - |        - |        - |     784 B |
+| 'Redis GET'     | /mnt/(...).json [52] |    734.0 μs |    63.00 μs |    58.93 μs |    639.6 μs |    825.2 μs |    5 | 141.6016 | 141.6016 | 141.6016 |  577837 B |
+| 'Hazelcast PUT' | /mnt/(...).json [52] |    908.7 μs |   195.46 μs |   173.27 μs |    713.7 μs |  1,316.3 μs |    5 | 248.0469 | 247.0703 | 247.0703 | 1170463 B |
+| 'Hazelcast GET' | /mnt/(...).json [52] |  1,131.5 μs |   325.16 μs |   271.53 μs |    240.9 μs |  1,278.3 μs |    6 |        - |        - |        - |    6800 B |
+| 'Redis SET'     | /mnt/(...).json [52] |  1,340.7 μs |   128.57 μs |   113.98 μs |  1,201.1 μs |  1,592.0 μs |    6 |        - |        - |        - |    2528 B |
+| 'Hazelcast PUT' | /mnt/(...).json [52] | 51,973.5 μs | 1,621.55 μs | 1,437.46 μs | 49,746.1 μs | 54,792.9 μs |    7 |        - |        - |        - |   60248 B |
+
+Benchmarks with issues:
+  CacheBenchmarks.'Hazelcast GET': RedisHazelcast(Runtime=.NET 9.0, IterationCount=15, LaunchCount=1, WarmupCount=5) [PayloadFile=/mnt/(...).json [52]]
+
+// * Warnings *
+MultimodalDistribution
+  CacheBenchmarks.'Redis GET': RedisHazelcast -> It seems that the distribution can have several modes (mValue = 3.11)
+  CacheBenchmarks.'Redis GET': RedisHazelcast -> It seems that the distribution can have several modes (mValue = 3)
+  CacheBenchmarks.'Redis GET': RedisHazelcast -> It seems that the distribution is bimodal (mValue = 3.5)
+
+// * Hints *
+Outliers
+  CacheBenchmarks.'Redis SET': RedisHazelcast     -> 1 outlier  was  removed, 2 outliers were detected (283.94 μs, 446.25 μs)
+  CacheBenchmarks.'Hazelcast PUT': RedisHazelcast -> 2 outliers were removed (447.04 μs, 2.21 ms)
+  CacheBenchmarks.'Hazelcast PUT': RedisHazelcast -> 1 outlier  was  removed (577.70 μs)
+  CacheBenchmarks.'Hazelcast GET': RedisHazelcast -> 1 outlier  was  removed (5.50 ms)
+  CacheBenchmarks.'Redis SET': RedisHazelcast     -> 1 outlier  was  removed (523.91 μs)
+  CacheBenchmarks.'Redis SET': RedisHazelcast     -> 1 outlier  was  removed (703.76 μs)
+  CacheBenchmarks.'Hazelcast PUT': RedisHazelcast -> 1 outlier  was  removed (5.80 ms)
+  CacheBenchmarks.'Hazelcast GET': RedisHazelcast -> 2 outliers were removed, 3 outliers were detected (240.91 μs, 4.72 ms, 12.98 ms)
+  CacheBenchmarks.'Redis SET': RedisHazelcast     -> 1 outlier  was  removed (1.75 ms)
+  CacheBenchmarks.'Hazelcast PUT': RedisHazelcast -> 1 outlier  was  removed (670.77 ms)
+// * Config Issues *
+
+// * Warnings *
+Configuration
+  Summary -> The exporter MarkdownExporter-github is already present in configuration. There may be unexpected results.
+  Summary -> The exporter HtmlExporter is already present in configuration. There may be unexpected results.
+
+// * Legends *
+  PayloadFile : Value of the 'PayloadFile' parameter
+  Mean        : Arithmetic mean of all measurements
+  Error       : Half of 99.9% confidence interval
+  StdDev      : Standard deviation of all measurements
+  Min         : Minimum
+  Max         : Maximum
+  Rank        : Relative position of current benchmark mean among all benchmarks (Arabic style)
+  Gen0        : GC Generation 0 collects per 1000 operations
+  Gen1        : GC Generation 1 collects per 1000 operations
+  Gen2        : GC Generation 2 collects per 1000 operations
+  Allocated   : Allocated memory per single operation (managed only, inclusive, 1KB = 1024B)
+  1 μs        : 1 Microsecond (0.000001 sec)
+
+// * Diagnostic Output - MemoryDiagnoser *
+
+
+// ***** BenchmarkRunner: End *****
+Run time: 00:07:18 (438.25 sec), executed benchmarks: 16
+
+Global total time: 00:07:23 (443.51 sec), executed benchmarks: 16
+// * Artifacts cleanup *
+Artifacts cleanup is finished

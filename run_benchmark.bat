@@ -11,10 +11,13 @@ if errorlevel 1 (
     exit /b 1
 )
 
+set "ARGS=%*"
+if "%ARGS%"=="" set "ARGS=--file load.json --files payloads/payload-small.json,payloads/payload-medium.json,payloads/payload-large.json --redis localhost:6379 --hazelcast-addresses localhost:5701"
+
 echo [hazedis] Running BenchmarkDotNet suite...
 dotnet run --configuration Release ^
   --project src\Hazedis.Benchmarks\Hazedis.Benchmarks.csproj ^
-  -- --file load.json --redis localhost:6379 --hazelcast-addresses localhost:5701
+  -- %ARGS%
 if errorlevel 1 (
     echo [hazedis] Benchmark failed.
     exit /b 1
