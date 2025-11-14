@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='utf-8' />
+<title>CacheBenchmarks-20251114-184729</title>
+
+<style type="text/css">
+	table { border-collapse: collapse; display: block; width: 100%; overflow: auto; }
+	td, th { padding: 6px 13px; border: 1px solid #ddd; text-align: right; }
+	tr { background-color: #fff; border-top: 1px solid #ccc; }
+	tr:nth-child(even) { background: #f8f8f8; }
+</style>
+</head>
+<body>
+<pre><code>
+BenchmarkDotNet v0.15.6, Linux Ubuntu 24.04.1 LTS (Noble Numbat)
+AMD Ryzen 9 5900X 3.69GHz, 1 CPU, 24 logical and 12 physical cores
+.NET SDK 9.0.111
+  [Host]         : .NET 9.0.10 (9.0.10, 9.0.1025.47515), X64 RyuJIT x86-64-v3
+  RedisHazelcast : .NET 9.0.10 (9.0.10, 9.0.1025.47515), X64 RyuJIT x86-64-v3
+</code></pre>
+<pre><code>Job=RedisHazelcast  Runtime=.NET 9.0  IterationCount=15  
+LaunchCount=1  WarmupCount=5  
+</code></pre>
+
+<table>
+<thead><tr><th>Method       </th><th>Mean</th><th>Error</th><th>StdDev</th><th>Min</th><th>Max</th><th>Rank</th><th>Gen0</th><th>Gen1</th><th>Gen2</th><th>Allocated</th>
+</tr>
+</thead><tbody><tr><td>&#39;Redis SET+GET&#39;</td><td>716.0 &mu;s</td><td>17.55 &mu;s</td><td>16.42 &mu;s</td><td>688.9 &mu;s</td><td>736.7 &mu;s</td><td>1</td><td>4.8828</td><td>-</td><td>-</td><td>83.23 KB</td>
+</tr><tr><td>&#39;Hazelcast PUT+GET&#39;</td><td>756.2 &mu;s</td><td>32.89 &mu;s</td><td>29.16 &mu;s</td><td>716.3 &mu;s</td><td>797.1 &mu;s</td><td>1</td><td>79.1016</td><td>79.1016</td><td>79.1016</td><td>433.24 KB</td>
+</tr></tbody></table>
+</body>
+</html>

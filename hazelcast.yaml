@@ -1,0 +1,29 @@
+hazelcast:
+  cluster-name: hazedis-cluster
+  properties:
+    hazelcast.http.healthcheck.enabled: "true"
+  network:
+    rest-api:
+      enabled: true
+      endpoint-groups:
+        HEALTH_CHECK:
+          enabled: true
+    join:
+      multicast:
+        enabled: false
+      tcp-ip:
+        enabled: true
+        member-list:
+          - hazedis-hazelcast:5701
+  map:
+    default:
+      in-memory-format: BINARY
+      backup-count: 1
+      async-backup-count: 0
+      time-to-live-seconds: 0
+      max-idle-seconds: 0
+      eviction:
+        size: 100000
+        max-size-policy: PER_NODE
+        eviction-policy: LRU
+        comparator-class-name: ""

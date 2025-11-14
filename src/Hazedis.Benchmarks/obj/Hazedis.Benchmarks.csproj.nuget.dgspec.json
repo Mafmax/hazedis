@@ -1,0 +1,82 @@
+{
+  "format": 1,
+  "restore": {
+    "/mnt/c/workspace/hazedis/src/Hazedis.Benchmarks/Hazedis.Benchmarks.csproj": {}
+  },
+  "projects": {
+    "/mnt/c/workspace/hazedis/src/Hazedis.Benchmarks/Hazedis.Benchmarks.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/mnt/c/workspace/hazedis/src/Hazedis.Benchmarks/Hazedis.Benchmarks.csproj",
+        "projectName": "Hazedis.Benchmarks",
+        "projectPath": "/mnt/c/workspace/hazedis/src/Hazedis.Benchmarks/Hazedis.Benchmarks.csproj",
+        "packagesPath": "/home/mafmax/.nuget/packages/",
+        "outputPath": "/mnt/c/workspace/hazedis/src/Hazedis.Benchmarks/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/mafmax/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "/usr/lib/dotnet/library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.100"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "dependencies": {
+            "BenchmarkDotNet": {
+              "target": "Package",
+              "version": "[0.15.6, )"
+            },
+            "Hazelcast.Net": {
+              "target": "Package",
+              "version": "[5.5.1, )"
+            },
+            "StackExchange.Redis": {
+              "target": "Package",
+              "version": "[2.9.32, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/lib/dotnet/sdk/9.0.111/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
